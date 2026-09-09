@@ -17,10 +17,7 @@
 - [ ] Demo rehearsed with a recorded fallback
 - [ ] Project II plan written
 
-## My notes
+---
 
-<!-- Advisor meeting: what was decided. -->
-
-<!-- Blockers. -->
-
-<!-- Team decisions and who is doing what. -->
+Your own notes for this week go in `terms/<your-term>/notes/week-15.md`, not here.
+This file is the shared plan — improve it if the course changes, but keep it general.

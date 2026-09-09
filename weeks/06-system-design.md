@@ -18,10 +18,7 @@
 ## Deliverables this week
 - [ ] Draw the architecture diagram, the ER diagram, and wireframes for the three main screens
 
-## My notes
+---
 
-<!-- Advisor meeting: what was decided. -->
-
-<!-- Blockers. -->
-
-<!-- Team decisions and who is doing what. -->
+Your own notes for this week go in `terms/<your-term>/notes/week-06.md`, not here.
+This file is the shared plan — improve it if the course changes, but keep it general.
