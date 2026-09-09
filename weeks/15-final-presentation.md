@@ -1,0 +1,26 @@
+# Week 15 — Prototype Demo and Evaluation
+
+> Syllabus (TR): *Ön prototip sunumu, dönem sonu proje değerlendirmesi ve Senior Design Project II için geliştirme planı*
+
+**Previous:** [Week 14](14-documentation.md)
+
+## Goals
+- Demo the prototype and plan Project II.
+
+## Key concepts
+- Demo the **working prototype**. Rehearse it; have a recorded fallback in case the live demo fails.
+- Present results against the success criteria, and be honest about limitations.
+- The **Project II plan**: what remains, in what order, by when.
+- Expect questions on design decisions — be ready to say why, not just what.
+
+## Deliverables this week
+- [ ] Demo rehearsed with a recorded fallback
+- [ ] Project II plan written
+
+## My notes
+
+<!-- Advisor meeting: what was decided. -->
+
+<!-- Blockers. -->
+
+<!-- Team decisions and who is doing what. -->
