@@ -49,41 +49,65 @@ what stops it from growing until it cannot be finished.
 README and the technical documentation are graded deliverables. A clean history
 built over six weeks looks nothing like one assembled the night before.
 
-**4. Tick the deliverables** at the bottom of each week note as you go, and record
-advisor meetings under `## My notes`.
+**4. Tick the deliverables** in each week file as you go, and record advisor
+meetings in your own `## Notes — <Name> (<term>)` section at the bottom.
 
 **5. Test the README on a clean machine.** Someone must be able to clone and run
 your project from it alone.
 
 ## Layout
 
-| Path | What it holds |
-|------|---------------|
-| [`weeks/`](weeks/) | The 15-week plan with deliverables |
-| [`docs/`](docs/) | Glossary |
-| [`terms/`](terms/) | One folder per cohort |
-| [`resources/syllabus/`](resources/syllabus/) | The official syllabus |
+```
+README.md        This page
+course-info.md   Glossary (Turkish ↔ English)
+weeks/NN-*.md    One file per week: the shared plan on top, everyone's notes below
+exams/           Past papers (none collected yet) and how to add one
+resources/       The official syllabus PDF
+```
 
 Put the project itself in its own repository — this one is for planning,
 documentation and notes.
 
+## Taking notes
+
+Open the week, scroll to the bottom, write under your own heading:
+
+```markdown
+## Notes — <Name> (<term>)
+### Lecture
+### Worked out by hand
+### Questions
+### Exam-worthy
+```
+
+Add your heading below the existing ones and never edit someone else's section —
+different sections merge in git without conflicts. Your section is **yours**. The
+shared plan at the top of the file is not — if the course changed, fix it there so
+the next person gets the corrected version.
+
 ## Who changes what
 
-| File | Who edits it | When |
+| What | Who edits it | When |
 |------|-------------|------|
-| `weeks/NN-*.md` | **anyone** | Only when the course itself changes — a new topic, a better reading, a correction. Never for personal notes. |
-| `docs/*.md` | **anyone** | When you learn something durable: a new exam pattern, a better source. |
-| `terms/<your-term>/people/<you>/notes/week-NN.md` | **only you** | Every week. This is your notebook. |
-| `terms/<your-term>/people/<you>/` | **only you** | Your assignments, projects, submissions. |
-| `terms/<your-term>/course/` | **anyone in that term** | Slides, syllabus and lab sheets the instructor issued. |
-| `exams/past/<term>/` | **anyone** | When you get hold of a new paper — blank or answered. Exam papers never go under `terms/`. |
+| Top of `weeks/NN-*.md` (goals, key concepts, deliverables) | **anyone** | Only when the course itself changes — a new topic, a better reading, a correction. Never for personal notes. |
+| `## Notes — <you>` in a week file | **only you** | Every week. This is your notebook. |
+| `course-info.md`, `exams/README.md` | **anyone** | When you learn something durable: a new exam pattern, a better source. |
+| `assignments/<term>-<you>/` | **only you** | Your assignments, reports, submissions. Use a lowercase, hyphenated name — `2026-2027-fall-efe-kurucay`, not `Efe Kuruçay`. Material whose author is not known goes in `assignments/<term>-unattributed/`. |
+| `resources/<term>/` | **anyone in that term** | Slides, syllabus and lab sheets the instructor issued — the same for everyone taking the course that term. |
+| `exams/` | **anyone** | When you get hold of a new paper — blank or answered. Exam papers never go under `assignments/`. |
 
 Two students in different years never touch the same file except to improve the
-shared plan — which is the point.
+shared plan — which is the point. Several students in the same term work side by
+side without ever touching the same file.
 
-## Contributing
+## Terms
 
-Create `terms/<YYYY>-<YYYY>-<term>/` with a `README.md` naming the advisor, the
-team and the project, and link the project's own repository from it. Future
-students benefit most from seeing what a real project's scope and timeline
-actually looked like.
+What a real project's scope, timeline and outcome actually looked like is the most
+useful thing a future student can read. When you take the course, add a row naming
+the instructor, the advisor, the team and the project, and link the project's own
+repository from it. Future students benefit most from seeing what a real project's
+scope and timeline actually looked like.
+
+| Term | Instructor | Schedule | Midterm | Final | Advisor / team / project | Notes |
+|------|-----------|----------|---------|-------|--------------------------|-------|
+| Fall 2026-2027 | TBD — fill in during week 1 | TBD | TBD | TBD | TBD | Efe — in every week file |

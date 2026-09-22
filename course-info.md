@@ -1,4 +1,8 @@
-# Glossary — Turkish ↔ English
+# CSE 491 — Course Info
+
+Source: [`resources/CSE491-syllabus.pdf`](resources/CSE491-syllabus.pdf) (official syllabus).
+
+## Glossary — Turkish ↔ English
 
 | Turkish | English |
 |---------|---------|
