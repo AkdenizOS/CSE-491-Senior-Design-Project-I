@@ -15,6 +15,32 @@ completes it.
 | Assignment / seminar | 1 | 40% |
 | Final | 1 | 60% |
 
+The table is the official syllabus. In **Fall 2026-2027** the
+[course syllabus](resources/2026-2027-fall/CSE491_Senior_Design_Project_I_Syllabus_Fall_2026-2027.pdf) splits
+the grade as follows; the first three components are entered as the midterm grade:
+
+| Component | Weight | When |
+|-----------|--------|------|
+| Project proposal, written with the supervisor | 20% | Week 5 — due Oct 18, 2026 |
+| Supervisor meeting records: 5 signed forms, 4% each | 20% | Weeks 2–13 |
+| Midterm report and presentation | 20% | Week 8 |
+| Final report, presentation and prototype demo | 40% | Week 15 / final exam period |
+
+- **Supervisor meetings.** Five are mandatory. Each counts only with a
+  [Supervisor Meeting Form](resources/2026-2027-fall/CSE491_Supervisor_Meeting_Form.docx) signed by the
+  supervisor and uploaded to Teams within one week of the meeting. Teams deadlines:
+  Meeting 2 Oct 16, Meeting 3 Oct 30, Meeting 4 Nov 13, Meeting 5 Nov 27.
+- **Deadlines are firm.** A few days' delay was tolerated once, for the first form; later
+  delays lower the grade. Only the group leader has to submit.
+- **Midterm report.** Its assignment and details are announced on Teams separately.
+- **TÜBİTAK 2209-A.** Groups are encouraged to apply with the CSE 491 proposal adapted to
+  TÜBİTAK's sections; the content is entered directly into the application system (TYBS),
+  and the group leader applies. No part of the grade depends on it.
+- **Contact:** Res. Asst. Berk Ercin, on MS Teams — immediately for any group, topic or
+  supervisor change.
+- AI assistants are permitted if declared in the report; every line must be explainable
+  in the defence. Commit history counts as evidence of individual contribution.
+
 ## The plan
 
 | # | Week | Deliverable | Note |
@@ -62,7 +88,7 @@ README.md        This page
 course-info.md   Glossary (Turkish ↔ English)
 weeks/NN-*.md    One file per week: the shared plan on top, everyone's notes below
 exams/           Past papers (none collected yet) and how to add one
-resources/       The official syllabus PDF
+resources/       The official syllabus PDF; 2026-2027-fall/ (that term's course syllabus and the blank supervisor meeting form)
 ```
 
 Put the project itself in its own repository — this one is for planning,
@@ -110,4 +136,4 @@ scope and timeline actually looked like.
 
 | Term | Instructor | Schedule | Midterm | Final | Advisor / team / project | Notes |
 |------|-----------|----------|---------|-------|--------------------------|-------|
-| Fall 2026-2027 | TBD — fill in during week 1 | TBD | TBD | TBD | TBD | Efe — in every week file |
+| Fall 2026-2027 | Course assistant: Res. Asst. Berk Ercin | TBD | Week 8: report and presentation | Week 15: report, presentation and demo | Dr. Taha Yiğit Alkan / GiraffeGraph | Efe — in every week file; project documents in [assignments/2026-2027-fall-efe-kurucay/giraffegraph/](assignments/2026-2027-fall-efe-kurucay/giraffegraph/) |
