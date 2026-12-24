@@ -1,0 +1,217 @@
+{
+ "lead": "Bitirme projesinin her adımı: proposal, requirements, tasarım, rapor ve demo.",
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=process"
+ },
+ "parts": [
+  {
+   "title": "Dersin düzeni",
+   "note": "Grup, danışman, not dağılımı ve deadline'lar",
+   "items": [
+    {
+     "slug": "process",
+     "title": "Dersin işleyişi: grup, danışman, not dağılımı, deadline'lar",
+     "lecture": "Week 1",
+     "min": 48,
+     "desc": "Grup ve konu kaydı, kime hangi kanaldan yazılır, 20/20/20/40 not dağılımı, bireysel not, yedi evaluation criteria ve 15 haftalık plan.",
+     "tags": [
+      "Syllabus"
+     ]
+    },
+    {
+     "slug": "supervisor-meetings",
+     "title": "Danışman toplantıları ve Supervisor Meeting Form",
+     "lecture": "Weeks 2–13",
+     "min": 54,
+     "desc": "Beş toplantının konusu, gündem, formun bütün alanları, action item yazmak, imza ve yükleme kuralları, danışmanın 4 seviyeli değerlendirmesi.",
+     "tags": [
+      "%20",
+      "Form"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Proposal",
+   "note": "Problem, literature review, requirements ve proposal",
+   "items": [
+    {
+     "slug": "problem-and-scope",
+     "title": "Problem, hedef kullanıcı, scope ve success criteria",
+     "lecture": "Weeks 2–3",
+     "min": 58,
+     "desc": "İlgi alanından gerçek bir probleme, problem statement, aim ve target users, scope'un içi ve dışı, ölçülebilir success criteria.",
+     "tags": []
+    },
+    {
+     "slug": "similar-systems",
+     "title": "Benzer sistemler ve literature review",
+     "lecture": "Week 4",
+     "min": 36,
+     "desc": "Benzer sistemi aramak ve okumak, karşılaştırma tablosu, gap'i yazmak, IEEE ya da APA ile kaynak, lisans ve academic integrity.",
+     "tags": []
+    },
+    {
+     "slug": "requirements",
+     "title": "Requirements analysis: FR, NFR, MoSCoW, traceability",
+     "lecture": "Week 5",
+     "min": 52,
+     "desc": "Functional ve non-functional requirement, \"The system shall …\" kalıbı, iyi requirement'ın altı özelliği, ölçülebilir NFR, MoSCoW, traceability.",
+     "tags": []
+    },
+    {
+     "slug": "proposal",
+     "title": "Project proposal'ı yazmak",
+     "lecture": "Week 5",
+     "min": 61,
+     "desc": "Şablonun header'ı ve dokuz bölümü tek tek: summary, problem, objectives, similar systems, requirements, method ve technology, work plan, risk.",
+     "tags": [
+      "%20"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tasarım ve geliştirme",
+   "note": "Design, ara rapor, geliştirme ve test",
+   "items": [
+    {
+     "slug": "design-and-technology",
+     "title": "System design ve technology selection",
+     "lecture": "Weeks 6–7",
+     "min": 61,
+     "desc": "Architecture ve component'ler, architecture style seçimi, ER diagram, UML, wireframe ve user flow, ağırlıklı karar tablosu ile teknoloji seçimi.",
+     "tags": []
+    },
+    {
+     "slug": "midterm-report",
+     "title": "Ara rapor ve sunum",
+     "lecture": "Week 8",
+     "min": 60,
+     "desc": "Ara raporun iskeleti ve derinliği, proposal'dan değişiklik kaydı, work package'lar, Weeks 9–15 Gantt planı ve kısa sunum.",
+     "tags": [
+      "%20"
+     ]
+    },
+    {
+     "slug": "build-and-test",
+     "title": "Repository, geliştirme ve test",
+     "lecture": "Weeks 9–13",
+     "min": 57,
+     "desc": "Grup repository'si, branching ve pull request, running skeleton ve CI, why yazan commit'ler, integration ve success criteria'ya karşı test.",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "title": "Final",
+   "note": "Final report, demo ve defence",
+   "items": [
+    {
+     "slug": "final-and-demo",
+     "title": "Final report, demo ve defence",
+     "lecture": "Weeks 14–15",
+     "min": 59,
+     "desc": "Final report'un iskeleti, sonuçları success criteria'ya karşı ölçmek, repository'nin son hali, README, demo ve defence soruları.",
+     "tags": [
+      "%40"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Finale hazırlık",
+   "note": "Final teslimi ve demo provası",
+   "items": [
+    {
+     "slug": "final-review",
+     "title": "Final teslimi ve demo provası",
+     "lecture": "Final",
+     "min": 48,
+     "desc": "Gereksinimi kanıtla, prototip demosunu prova et ve rapordaki iddiaları kontrol et."
+    }
+   ]
+  },
+  {
+   "title": "Haftalık notlar",
+   "note": "Her haftanın hedefleri, kavramları ve okuma listesi (İngilizce)",
+   "items": [
+    {
+     "title": "1 · Course Introduction and Project Expectations",
+     "file": "weeks/01-course-introduction.md"
+    },
+    {
+     "title": "2 · Discussing Project Ideas",
+     "file": "weeks/02-idea-generation.md"
+    },
+    {
+     "title": "3 · Finalizing Scope and Success Criteria",
+     "file": "weeks/03-scope-definition.md"
+    },
+    {
+     "title": "4 · Reviewing Similar Systems and Technical Sources",
+     "file": "weeks/04-literature-review.md"
+    },
+    {
+     "title": "5 · Requirements Analysis",
+     "file": "weeks/05-requirements-analysis.md"
+    },
+    {
+     "title": "6 · System Architecture and Design",
+     "file": "weeks/06-system-design.md"
+    },
+    {
+     "title": "7 · Selecting Technologies and Tools",
+     "file": "weeks/07-technology-selection.md"
+    },
+    {
+     "title": "8 · Interim Report and Presentation",
+     "file": "weeks/08-interim-report.md"
+    },
+    {
+     "title": "9 · Repository and Project Skeleton",
+     "file": "weeks/09-repository-setup.md"
+    },
+    {
+     "title": "10 · Core Components",
+     "file": "weeks/10-core-development.md"
+    },
+    {
+     "title": "11 · User Interface and Workflows",
+     "file": "weeks/11-ui-development.md"
+    },
+    {
+     "title": "12 · Integration and First Working Version",
+     "file": "weeks/12-integration.md"
+    },
+    {
+     "title": "13 · Prototype Testing and Improvements",
+     "file": "weeks/13-testing-and-fixes.md"
+    },
+    {
+     "title": "14 · Final Report and Documentation",
+     "file": "weeks/14-documentation.md"
+    },
+    {
+     "title": "15 · Prototype Demo and Evaluation",
+     "file": "weeks/15-final-presentation.md"
+    }
+   ]
+  },
+  {
+   "title": "Belgeler",
+   "note": "Syllabus ve danışman toplantı formu",
+   "items": [
+    {
+     "title": "Syllabus 2026–2027",
+     "file": "resources/2026-2027-fall/CSE491_Senior_Design_Project_I_Syllabus_Fall_2026-2027.pdf"
+    },
+    {
+     "title": "Supervisor Meeting Form",
+     "file": "resources/2026-2027-fall/CSE491_Supervisor_Meeting_Form.docx"
+    }
+   ]
+  }
+ ]
+}
