@@ -3,7 +3,7 @@
     .w-design-and-technology-box { border: 1px solid var(--border); border-radius: var(--radius-lg); padding: var(--sp-4); margin: var(--sp-3) 0; background: var(--bg-elevated); min-width: 0; }
     .w-design-and-technology-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 8px 14px; }
     .w-design-and-technology-grid label { display: flex; flex-direction: column; gap: 3px; font-size: .9rem; font-weight: 600; color: var(--fg); min-width: 0; }
-    .w-design-and-technology-box select, .w-design-and-technology-box input[type=text], .w-design-and-technology-box input[type=number], .w-design-and-technology-box textarea { font: 500 .92rem 'Inter Tight', system-ui, sans-serif; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); background: var(--paper); color: var(--fg); max-width: 100%; min-width: 0; box-sizing: border-box; }
+    .w-design-and-technology-box select, .w-design-and-technology-box input[type=text], .w-design-and-technology-box input[type=number], .w-design-and-technology-box textarea { font: 500 .92rem 'Manrope', system-ui, sans-serif; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); background: var(--paper); color: var(--fg); max-width: 100%; min-width: 0; box-sizing: border-box; }
     .w-design-and-technology-box textarea { width: 100%; font-family: 'JetBrains Mono', monospace; font-size: .86rem; line-height: 1.5; }
     .w-design-and-technology-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0; }
     .w-design-and-technology-err { color: var(--orange-700); font-weight: 600; font-size: .92rem; min-height: 1.2em; margin: 4px 0; }
@@ -1004,7 +1004,7 @@ const DT = {
       y += rowH[r] + gapY;
     }
     const VW = pad * 2 + cols * W + (cols - 1) * gapX, VH = y - gapY + pad;
-    let s = `<svg viewBox="0 0 ${VW} ${VH}" role="img" aria-label="ER diagram"><g font-family="Inter Tight, sans-serif" font-size="13">`;
+    let s = `<svg viewBox="0 0 ${VW} ${VH}" role="img" aria-label="ER diagram"><g font-family="Manrope, sans-serif" font-size="13">`;
     model.rels.forEach((r, i) => {
       const a = pos[r.from], b = pos[r.to];
       const off = (i % 2 ? 1 : -1) * 6 * (model.rels.filter((q) => (q.from === r.from && q.to === r.to) || (q.from === r.to && q.to === r.from)).indexOf(r));
@@ -1080,7 +1080,7 @@ const DT = {
     const colW = 104, x0 = 56, top = 34, step = 34;
     const VW = x0 * 2 + colW * (P.length - 1), VH = top + 20 + step * msgs.length + 12;
     const X = (i) => x0 + i * colW;
-    let s = `<svg viewBox="0 0 ${VW} ${VH}" role="img" aria-label="Sequence diagram"><defs><marker id="dt-ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="var(--fg)"/></marker><marker id="dt-ahc" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="var(--accent)"/></marker></defs><g font-family="Inter Tight, sans-serif" font-size="11.5">`;
+    let s = `<svg viewBox="0 0 ${VW} ${VH}" role="img" aria-label="Sequence diagram"><defs><marker id="dt-ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="var(--fg)"/></marker><marker id="dt-ahc" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="var(--accent)"/></marker></defs><g font-family="Manrope, sans-serif" font-size="11.5">`;
     P.forEach((p, i) => {
       s += `<rect x="${X(i) - 48}" y="4" width="96" height="22" rx="5" fill="var(--blue-050)" stroke="var(--fg-brand)"/><text x="${X(i)}" y="19" text-anchor="middle" font-weight="700" fill="var(--fg-brand)">${p}</text>`;
       s += `<line x1="${X(i)}" y1="26" x2="${X(i)}" y2="${VH - 4}" stroke="var(--border-strong)" stroke-dasharray="4 4"/>`;

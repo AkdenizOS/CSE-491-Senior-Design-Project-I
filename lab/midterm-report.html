@@ -4,7 +4,7 @@
     .w-midterm-report-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 6px 0; }
     .w-midterm-report-row label { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-weight: 600; font-size: .9rem; color: var(--fg); min-width: 0; }
     .w-midterm-report-row .btn { width: auto; flex: 0 0 auto; }
-    .w-midterm-report-in { font: 500 .9rem 'Inter Tight', sans-serif; padding: 4px 8px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); background: var(--paper); color: var(--fg); min-width: 0; max-width: 100%; box-sizing: border-box; }
+    .w-midterm-report-in { font: 500 .9rem 'Manrope', sans-serif; padding: 4px 8px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); background: var(--paper); color: var(--fg); min-width: 0; max-width: 100%; box-sizing: border-box; }
     .w-midterm-report-num { width: 4.2em; }
     .w-midterm-report-wide { flex: 1 1 220px; }
     .w-midterm-report-err { color: var(--bad); font-weight: 600; font-size: .9rem; margin: 4px 0; }
@@ -1002,7 +1002,7 @@ runCpmStepper(CPM_EXAMPLE, 9, "Oda rezervasyonu: WP1–WP7, weeks 9–15");
     const cols = last - first + 1, CW = 46, LW = 64, RH = 26, top = 68;
     const W = LW + cols * CW + 8, H = top + res.wps.length * RH + 10;
     const x = w => LW + (w - first) * CW;
-    let g = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Gantt chart" style="font-family:'Inter Tight',sans-serif">`;
+    let g = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Gantt chart" style="font-family:'Manrope',sans-serif">`;
     for (let w = first; w <= last; w++) {
       g += `<rect x="${x(w)}" y="0" width="${CW}" height="${H}" fill="${w === 8 ? "var(--orange-100)" : (w % 2 ? "var(--paper)" : "var(--bg-muted)")}"/>`;
       g += `<text x="${x(w) + CW / 2}" y="13" text-anchor="middle" font-size="11" font-weight="700" fill="var(--fg)">W${w}</text>`;
