@@ -35,6 +35,7 @@
   {
    "title": "Proposal",
    "note": "Problem, literature review, requirements ve proposal",
+   "exam": "vize",
    "items": [
     {
      "slug": "problem-and-scope",
@@ -73,8 +74,9 @@
    ]
   },
   {
-   "title": "Tasarım ve geliştirme",
-   "note": "Design, ara rapor, geliştirme ve test",
+   "title": "Tasarım ve ara rapor",
+   "note": "System design, teknoloji seçimi, ara rapor ve sunum",
+   "exam": "vize",
    "items": [
     {
      "slug": "design-and-technology",
@@ -93,7 +95,14 @@
      "tags": [
       "%20"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "title": "Geliştirme ve test",
+   "note": "Repository, geliştirme ve test",
+   "exam": "final",
+   "items": [
     {
      "slug": "build-and-test",
      "title": "Repository, geliştirme ve test",
@@ -105,8 +114,9 @@
    ]
   },
   {
-   "title": "Final",
-   "note": "Final report, demo ve defence",
+   "title": "Final teslimi",
+   "note": "Final report, demo, defence ve prova",
+   "exam": "final",
    "items": [
     {
      "slug": "final-and-demo",
@@ -117,13 +127,7 @@
      "tags": [
       "%40"
      ]
-    }
-   ]
-  },
-  {
-   "title": "Finale hazırlık",
-   "note": "Final teslimi ve demo provası",
-   "items": [
+    },
     {
      "slug": "final-review",
      "title": "Final teslimi ve demo provası",
