@@ -41,9 +41,9 @@
 <header class="lesson-head">
           <div class="lesson-head__meta"><span class="chip">Weeks 9–13</span><span class="chip">Syllabus §2 §4 §5 §6</span><span class="chip chip--exam">Sınav yok, teslim var</span><span class="src">~57 dk · 12 bölüm</span></div>
           <h1>Repository, geliştirme ve test</h1>
-          <p class="lead">Midterm'den sonra beş hafta yazmaktan yapmaya geçersin. Week 9'da tek bir grup repository'si ve çalışan bir iskelet kurulur, Week 10'da core components, Week 11'de arayüz, Week 12'de integration, Week 13'te test. Bu derste her haftanın syllabus'taki konusunu ve milestone'unu, repodaki haftalık planı, commit geçmişinin neden notunu etkilediğini ve prototipi Week 3'te yazdığın success criteria'ya karşı nasıl test edeceğini göreceksin.</p>
-          <p class="src">Not: Bu haftaların slaytı ve ders notu yok. Syllabus §5 her hafta için sadece bir konu ve bir milestone yazıyor, weeks/09–13'teki kişisel not bölümleri boş. Konu Fall 2026-27 term syllabus'ı (MS Teams'te dağıtıldı, GitHub'daki repoda henüz yok) ve repodaki haftalık plan (weeks/09–13) üzerinden anlatıldı. Haftalık plandaki deliverable listeleri ("CI green", "Deployed and reachable" gibi) repo yazarının planı, hocanın şartı değil; sayfada "repo planı" diye işaretli.</p>
-          <!-- Kaynak: resources/2026-2027-fall/CSE491_Senior_Design_Project_I_Syllabus_Fall_2026-2027.pdf s.2 (§2 Recommended meeting schedule M4–M5, §4 bireysel düzeltme), s.3 (evaluation criteria 4–5, §5 weeks 9–13), s.4 (§6 Version control, Academic integrity, Continuity) · weeks/09-repository-setup.md, 10-core-development.md, 11-ui-development.md, 12-integration.md, 13-testing-and-fixes.md, 14-documentation.md (repository ve README beklentisi) · README.md "How to use this repository" madde 1, 3, 5 ve "Put the project itself in its own repository" · course-info.md (code repository, branch, integration, continuous integration, deployment, testing, known limitations) · resources/2026-2027-fall/CSE491_Supervisor_Meeting_Form.docx (alanlar). Bütün örnek projeler (RoomFinder, sensör dashboard'u) uydurma. HTTP status code, Git, GitHub Actions ve percentile anlatımı genel yazılım bilgisi, hocanın belgesi değil. -->
+          <p class="lead">Midterm'den sonra beş hafta yazmaktan yapmaya geçersin. Week 9'da tek bir grup repository'si ve çalışan bir iskelet kurulur, Week 10'da core components, Week 11'de arayüz, Week 12'de integration, Week 13'te test. Bu derste her haftanın syllabus'taki konusunu ve milestone'unu, haftalık planı, commit geçmişinin neden notunu etkilediğini ve prototipi Week 3'te yazdığın success criteria'ya karşı nasıl test edeceğini göreceksin.</p>
+          <p class="src">Not: Bu haftaların slaytı ve ders notu yok. Syllabus §5 her hafta için sadece bir konu ve bir milestone yazıyor, 9–13. hafta planları'teki kişisel not bölümleri boş. Konu Fall 2026-27 term syllabus'ı (MS Teams'te dağıtıldı, GitHub'daki repoda henüz yok) ve haftalık plan (9–13. hafta planları) üzerinden anlatıldı. Haftalık plandaki deliverable listeleri ("CI green", "Deployed and reachable" gibi) repo yazarının planı, hocanın şartı değil; sayfada "haftalık plan" diye işaretli.</p>
+          <!-- Kaynak: resources/2026-2027-fall/CSE491_Senior_Design_Project_I_Syllabus_Fall_2026-2027.pdf s.2 (§2 Recommended meeting schedule M4–M5, §4 bireysel düzeltme), s.3 (evaluation criteria 4–5, §5 weeks 9–13), s.4 (§6 Version control, Academic integrity, Continuity) · 9. hafta planı, 10-core-development.md, 11-ui-development.md, 12-integration.md, 13-testing-and-fixes.md, 14-documentation.md (repository ve README beklentisi) · README.md "How to use this repository" madde 1, 3, 5 ve "Put the project itself in its own repository" · course-info.md (code repository, branch, integration, continuous integration, deployment, testing, known limitations) · resources/2026-2027-fall/CSE491_Supervisor_Meeting_Form.docx (alanlar). Bütün örnek projeler (RoomFinder, sensör dashboard'u) uydurma. HTTP status code, Git, GitHub Actions ve percentile anlatımı genel yazılım bilgisi, hocanın belgesi değil. -->
         </header>
 
 <article class="lesson">
@@ -125,11 +125,11 @@
     <p>Repository (kod deposu) iki iş görür. Birincisi, değerlendirici projeyi oradan indirip çalıştırır; içi düzensizse criterion 5'te ("repository hygiene") puan kaybedersin. İkincisi, commit geçmişi kimin ne yaptığını gösterir; bireysel notun buna göre ayarlanır. Repo README'sinin uyarısı: "A clean history built over six weeks looks nothing like one assembled the night before."</p>
   </div>
   <div class="box box--rule">
-    <span class="box__label">Kural · syllabus §6 ve repo planı</span>
+    <span class="box__label">Kural · syllabus §6 ve haftalık plan</span>
     <p><strong>§6 Version control:</strong> "All code is kept in a single group repository from Week 9 onwards. Commit history is part of the evidence of individual contribution — commit your own work under your own account, regularly, throughout the semester."</p>
     <p><strong>§6 Academic integrity:</strong> "External code, libraries, datasets, figures and text must be cited and licence-compatible." Repository'ye kopyaladığın her dış kodun licence'ı seninkiyle uyumlu olmalı ve kaynağı yazılmalı.</p>
-    <p><strong>Repo planı (weeks/09):</strong> "GitHub repository from day one — it is a graded deliverable in week 14." "Repository layout, README.md, .gitignore, licence."</p>
-    <p><strong>Repo planı (weeks/14):</strong> "GitHub repository — graded. Clean history, no secrets, no junk files."</p>
+    <p><strong>Haftalık plan (9. hafta planı):</strong> "GitHub repository from day one — it is a graded deliverable in week 14." "Repository layout, README.md, .gitignore, licence."</p>
+    <p><strong>Haftalık plan (14. hafta planı):</strong> "GitHub repository — graded. Clean history, no secrets, no junk files."</p>
     <p><strong>Repo README'si:</strong> "Put the project itself in its own repository" (ders reposu plan ve notlar için) ve "Test the README on a clean machine. Someone must be able to clone and run your project from it alone."</p>
     <p>Dosya dosya: <code>README.md</code> projenin ne olduğu ve nasıl kurulup çalıştırılacağı; <code>.gitignore</code> Git'in takip etmeyeceği dosyalar (bağımlılık klasörleri, build çıktısı, <code>.env</code>); <code>LICENSE</code> kodun hangi şartlarla kullanılabileceği; <code>.env.example</code> gerçek değerler olmadan hangi ayarların gerektiği.</p>
   </div>
@@ -186,7 +186,7 @@
   </div>
   <div class="quiz" id="q-bt-repo-1">
     <p class="quiz__q">Bir grup <code>.env</code> dosyasını (veritabanı şifresi içinde) ve <code>node_modules/</code> klasörünü commit etmiş, <code>.env.example</code> yok. En doğru düzeltme hangisi?</p>
-    <button class="quiz__opt">Sadece <code>node_modules/</code>'ü silmek; <code>.env</code> takım arkadaşlarının işine yarıyor<span class="why">Şifre public bir repo'da herkesin işine yarar. Secret'lar repo'ya girmez (weeks/12: "Never commit credentials"); takım arkadaşları için <code>.env.example</code> var.</span></button>
+    <button class="quiz__opt">Sadece <code>node_modules/</code>'ü silmek; <code>.env</code> takım arkadaşlarının işine yarıyor<span class="why">Şifre public bir repo'da herkesin işine yarar. Secret'lar repo'ya girmez (12. hafta planı: "Never commit credentials"); takım arkadaşları için <code>.env.example</code> var.</span></button>
     <button class="quiz__opt" data-correct>İkisini repo'dan çıkarıp <code>.gitignore</code>'a eklemek, değerleri boş bir <code>.env.example</code> koymak ve sızan şifreyi değiştirmek<span class="why">Doğru. Silmek geçmişten silmez; şifre Git geçmişinde kalır, o yüzden değiştirilmeli (Bölüm 8).</span></button>
     <button class="quiz__opt">Repo'yu private yapmak; o zaman sorun kalmaz<span class="why">Private repo da değerlendiriciye ve sonraki dönemde başkalarına açılır, ve junk dosyalar yine "repository hygiene"i bozar. Sorunu gizlemek çözmek değil.</span></button>
   </div>
@@ -200,7 +200,7 @@
     <p>Üç kişi aynı anda aynı dosyalara yazınca biri ötekinin işini bozar. Çözüm, <code>main</code> branch'ini "her zaman çalışan sürüm" olarak korumak. Herkes kendi işini ayrı bir feature branch'te yapar, iş bitince bir pull request (PR) açar, CI test'leri geçer, bir takım arkadaşı okur, sonra <code>main</code>'e merge edilir.</p>
   </div>
   <div class="box box--rule">
-    <span class="box__label">Kural · repo planı (weeks/09) ve terimler</span>
+    <span class="box__label">Kural · 9. hafta planı ve terimler</span>
     <p>"Branching: <code>main</code> protected, feature branches, pull requests. Agree the workflow with the team."</p>
     <ul>
       <li><strong>Branch (dal):</strong> commit'lerin ayrı bir hattı. <code>main</code> ortak sürüm, <code>feature/booking-api</code> gibi branch'ler tek bir iş için.</li>
@@ -213,7 +213,7 @@
     <p class="w-build-and-test-guess"><b>Önce tahmin et:</b> RoomFinder'da Cem, CI'ı kırmızı olan bir branch'i main'e almak istiyor ve bir ara da main'e doğrudan push deniyor. Protection kuralları açıkken bu iki işlemden hangisi geçer? Sonra adım adım oynat; her adımın sonucunu kod kuralları uygulayarak hesaplıyor.</p>
     <div id="wbt-git-step"></div>
   </div>
-  <!-- Kaynak: weeks/09 Key concepts. Branch protection kuralları GitHub'ın genel özelliği (required pull request, required status checks, required approvals); simülasyon bunların sade bir modeli. -->
+  <!-- Kaynak: 9. hafta planı Key concepts. Branch protection kuralları GitHub'ın genel özelliği (required pull request, required status checks, required approvals); simülasyon bunların sade bir modeli. -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -239,7 +239,7 @@
     <p>Yaygın hata, önce veritabanını tamamen bitirmek, sonra bütün API'ı, en son arayüzü yazmak. Week 12'de parçalar ilk kez birleşir ve hiçbiri ötekine uymaz. Running skeleton bunun tersi: ilk gün, her katmandan geçen en ince yol çalışır. RoomFinder'da bu, tek bir sayfanın <code>GET /api/v1/health</code>'i çağırıp veritabanından tek bir satır okuyarak "OK" göstermesi. Sonraki her iş bu çalışan borunun içine eklenir.</p>
   </div>
   <div class="box box--rule">
-    <span class="box__label">Kural · repo planı (weeks/09)</span>
+    <span class="box__label">Kural · 9. hafta planı</span>
     <p>"A <strong>running skeleton</strong>: the thinnest end-to-end path that executes, so integration is never a surprise."</p>
     <p>"CI from the start — tests running on every push cost an hour now and save days later."</p>
     <p>CI (continuous integration, sürekli bütünleştirme): her push'ta ve her PR'da test'leri otomatik çalıştıran bir sunucu işi. GitHub'da bu bir workflow dosyasıdır (<code>.github/workflows/*.yml</code>). Sonucu PR sayfasında yeşil tik ya da kırmızı çarpı olarak görünür; branch protection bu sonuca bakar.</p>
@@ -260,7 +260,7 @@ jobs:
       - run: pytest backend/tests</code></pre>
     <p>İlk test tek satırlık: health endpoint'i 200 dönüyor mu. Az görünür ama artık bir zemin var: bundan sonra yazılan her test her push'ta çalışır, kimse test'i "unutamaz".</p>
   </div>
-  <div class="box box--exam" data-exam="w09-deliverable"><span class="box__label">weeks/09 Deliverables · ödev sorusu</span>
+  <div class="box box--exam" data-exam="w09-deliverable"><span class="box__label">9. hafta planı Deliverables · ödev sorusu</span>
     <p>"Repository created, skeleton runs, CI green, every member has pushed once"</p>
     <p class="src">Not: Bu deliverable repo yazarının planı, hocanın şartı değil. Syllabus Week 9 için sadece "Creation of code repository, preparation of project skeleton and setup of development environment" konusunu ve Meeting 4'ü yazıyor.</p>
     <p><strong>Görev:</strong> Sensör dashboard'u grubu için (backend + web arayüzü, üç kişi) bu deliverable'ın dört parçasını Week 9 içinde bitirecek bir görev listesi yaz: görev, sahibi, "bitti" sayılma koşulu.</p>
@@ -277,7 +277,7 @@ jobs:
       </table></div>
       <p>Dört parça: repository created (satır 1), skeleton runs (2, 3), CI green (4, 5), every member has pushed once (A, B, C kendi PR'larıyla). Son satırdaki "bilerek bozulan test" kontrolü, CI'ın gerçekten test çalıştırdığını kanıtlıyor.</p>
     </div></details>
-    <!-- Kaynak: weeks/09 Deliverables this week ve Key concepts; syllabus §5 Week 9. Görev listesi uydurma örnek. -->
+    <!-- Kaynak: 9. hafta planı Deliverables this week ve Key concepts; syllabus §5 Week 9. Görev listesi uydurma örnek. -->
   </div>
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
@@ -303,10 +303,10 @@ jobs:
     <p>Commit mesajını iki kişi okur. Biri üç hafta sonraki sen ya da takım arkadaşın: "bu satır neden böyle?" diye soracak. Öteki değerlendirici: "bu öğrenci dönem boyunca ne yaptı?" diye bakacak. "fix" ikisine de bir şey söylemez. "Return 409 when a booking overlaps an existing one" ikisine de söyler.</p>
   </div>
   <div class="box box--rule">
-    <span class="box__label">Kural · syllabus §4, §6 ve repo planı</span>
+    <span class="box__label">Kural · syllabus §4, §6 ve haftalık plan</span>
     <p><strong>§4:</strong> "Group deliverables receive a group grade, which is then adjusted per student according to individual contribution as evidenced by meeting attendance, repository commit history and the supervisor's assessment. A student whose individual contribution cannot be evidenced may receive a lower grade than the rest of the group."</p>
     <p><strong>§6:</strong> "commit your own work under your own account, regularly, throughout the semester."</p>
-    <p><strong>Repo planı (weeks/09):</strong> "Commit messages that say why."</p>
+    <p><strong>Haftalık plan (9. hafta planı):</strong> "Commit messages that say why."</p>
     <p>İyi bir mesaj: emir kipinde kısa bir özet (ne değişti) ve gerekirse ikinci paragrafta neden. Bir commit tek bir mantıksal değişiklik.</p>
   </div>
   <div class="box box--example">
@@ -377,9 +377,9 @@ jobs:
     <p>Frontend'i yazan kişi backend'i yazan kişiyi her gün beklemek istemez. Aradaki sözleşme (contract) işin başında yazılırsa ikisi paralel çalışır: hangi URL, hangi istek, hangi cevap, hangi hata. Bu sözleşmenin adı API design, ve "document as you go" kuralı tam bunun için.</p>
   </div>
   <div class="box box--rule">
-    <span class="box__label">Kural · syllabus §5 Week 10 ve repo planı (weeks/10)</span>
+    <span class="box__label">Kural · syllabus §5 Week 10 ve 10. hafta planı</span>
     <p><strong>Syllabus:</strong> "Development of core data structures, database, API, services or main software components." Milestone: "Repository link submitted on MS Teams."</p>
-    <p><strong>Repo planı:</strong></p>
+    <p><strong>Haftalık plan:</strong></p>
     <ul>
       <li>"Database schema, migrations, seed data." Migration: şema değişikliğinin sıralı, versiyonlu bir dosya olarak yazılması (<code>0001_create_rooms</code>, <code>0002_create_bookings</code>). Seed data: geliştirme ve demo için başlangıç verisi.</li>
       <li>"Core data structures and business logic." Business logic: projeyi proje yapan kurallar (örneğin "aynı odada çakışan iki rezervasyon olamaz").</li>
@@ -387,7 +387,7 @@ jobs:
       <li>"Write tests alongside the code, not after."</li>
       <li>"Keep the skeleton running — never leave <code>main</code> broken."</li>
     </ul>
-    <p>Repo planının deliverable'ları: "Data layer done and migrated", "Core API endpoints working and documented", "Tests passing".</p>
+    <p>Haftalık planın deliverable'ları: "Data layer done and migrated", "Core API endpoints working and documented", "Tests passing".</p>
   </div>
   <div class="box box--example">
     <span class="box__label">Örnek · RoomFinder'ın API dokümanından bir sayfa</span>
@@ -412,11 +412,11 @@ jobs:
     <ul>
       <li>Uygulanmış bir migration'ı sonradan düzenlemek. Takım arkadaşının veritabanında eski hâli çalıştı; değişiklik yeni bir migration olmalı.</li>
       <li>Response şeklini frontend'e haber vermeden değiştirmek. Doküman ve test aynı PR'da güncellenir.</li>
-      <li>Test'leri "sonra" yazmak. Week 13'te test yazacak zaman kalmaz; repo planı "alongside the code" diyor.</li>
+      <li>Test'leri "sonra" yazmak. Week 13'te test yazacak zaman kalmaz; haftalık plan "alongside the code" diyor.</li>
       <li>Her hatada 500 dönmek. Demo'da yanlış girilen bir tarih "Internal Server Error" gösterirse criterion 4'teki "robustness" düşer.</li>
     </ul>
   </div>
-  <div class="box box--exam" data-exam="w10-api-doc"><span class="box__label">weeks/10 Deliverables · ödev sorusu</span>
+  <div class="box box--exam" data-exam="w10-api-doc"><span class="box__label">10. hafta planı Deliverables · ödev sorusu</span>
     <p>"Core API endpoints working and documented" · "Tests passing"</p>
     <p class="src">Not: Bu deliverable repo yazarının planı; syllabus Week 10 için konuyu ve repository link'i milestone'unu yazıyor.</p>
     <p><strong>Görev:</strong> Sensör dashboard'u için şu endpoint'i dokümante et ve en az dört test yaz (isim + beklenen sonuç yeterli): bir sensörün belirli bir zaman aralığındaki ölçümlerini döndüren endpoint.</p>
@@ -441,9 +441,9 @@ jobs:
       </ol>
       <p>Doküman <code>docs/api.md</code>'de ve endpoint'le aynı PR'da. Boş aralık için 200 + boş liste seçildi; bu bir karar ve dokümanda yazılı olduğu için frontend boş state'i ona göre gösterir.</p>
     </div></details>
-    <!-- Kaynak: weeks/10 Key concepts ve Deliverables. Endpoint uydurma örnek. -->
+    <!-- Kaynak: 10. hafta planı Key concepts ve Deliverables. Endpoint uydurma örnek. -->
   </div>
-  <div class="box box--exam" data-exam="w10-data-layer"><span class="box__label">weeks/10 Deliverables · ödev sorusu</span>
+  <div class="box box--exam" data-exam="w10-data-layer"><span class="box__label">10. hafta planı Deliverables · ödev sorusu</span>
     <p>"Data layer done and migrated" · Key concept: "Database schema, migrations, seed data."</p>
     <p class="src">Not: Bu deliverable repo yazarının planı, hocanın şartı değil. Syllabus Week 10 için yalnızca konuyu ("core data structures, database, API, services or main software components") ve "Repository link submitted on MS Teams" milestone'unu yazıyor.</p>
     <p><strong>Görev:</strong> RoomFinder'ın veri katmanını yaz: <code>rooms</code> ve <code>bookings</code> tabloları için sıralı migration'lar, 12 odalık seed data ve Meeting 4'te kararlaştırılan çakışma kuralını (back-to-back rezervasyon serbest) uygulayan sorgu. Sonra "done and migrated" sayılma koşullarını yaz.</p>
@@ -504,8 +504,7 @@ COMMIT;            -- 201</code></pre>
         <li>Üç üye de aynı komutlarla kendi makinesinde aynı şemayı kurabiliyor; komutlar README'de.</li>
       </ol>
     </div></details>
-    <!-- Kaynak: weeks/10-core-development.md Key concepts ve Deliverables. RoomFinder uydurma; çakışma kuralı bu sayfanın Meeting 4 örneğindeki karar. SQL python3 -I + sqlite3 ile çalıştırıldı: 3 migration + 12 oda seed; oda 3 (10:30–11:30) için 11:00–12:00, 10:45–11:15, 10:00–12:00 çakışıyor; 11:30–12:30, 10:00–10:30 serbest; CHECK, FOREIGN KEY, UNIQUE ve capacity CHECK reddetti; strftime CHECK 10:00:00.500Z ve +03:00 biçimini reddetti; biçim kısıtı olmadan TEXT CHECK 10:00:00Z → 10:00:00.500Z aralığını reddediyor. Eşzamanlılık: transaction'sız iki bağlantı ikisi de 0 okuyup 2 satır ekledi; BEGIN IMMEDIATE + timeout=5 ile 20 denemede hep [201, 409] ve 1 satır; timeout=0'da ikinci BEGIN IMMEDIATE "database is locked". -->
-    <p><a href="https://github.com/AkdenizOS/CSE-491-Senior-Design-Project-I/blob/main/weeks/10-core-development.md" target="_blank" rel="noopener">Orijinal madde: weeks/10-core-development.md ↗</a></p>
+    <!-- Kaynak: 10. hafta planı Key concepts ve Deliverables. RoomFinder uydurma; çakışma kuralı bu sayfanın Meeting 4 örneğindeki karar. SQL python3 -I + sqlite3 ile çalıştırıldı: 3 migration + 12 oda seed; oda 3 (10:30–11:30) için 11:00–12:00, 10:45–11:15, 10:00–12:00 çakışıyor; 11:30–12:30, 10:00–10:30 serbest; CHECK, FOREIGN KEY, UNIQUE ve capacity CHECK reddetti; strftime CHECK 10:00:00.500Z ve +03:00 biçimini reddetti; biçim kısıtı olmadan TEXT CHECK 10:00:00Z → 10:00:00.500Z aralığını reddediyor. Eşzamanlılık: transaction'sız iki bağlantı ikisi de 0 okuyup 2 satır ekledi; BEGIN IMMEDIATE + timeout=5 ile 20 denemede hep [201, 409] ve 1 satır; timeout=0'da ikinci BEGIN IMMEDIATE "database is locked". -->
   </div>
   <div class="box box--exam" data-exam="syl2-meeting4"><span class="box__label">Syllabus §2 Meeting 4 + Supervisor Meeting Form · proje sorusu</span>
     <p>"4 · Week 9–10 · Progress on core components; repository and development environment; risks and re-planning" — Teams son günü: 13 Kasım 2026.</p>
@@ -547,12 +546,12 @@ COMMIT;            -- 201</code></pre>
   <h2>Week 11: arayüz, iş akışları, error ve empty state'ler</h2>
   <div class="box box--intuition">
     <span class="box__label">Sezgi · demo mutlu yolda değil, kenarda düşer</span>
-    <p>Demo'yu yapan herkes mutlu yolu (happy path) dener: doğru tarih, boş oda, rezervasyon tamam. Değerlendirici ise boş alanı gönderir, olmayan bir tarihi yazar, interneti yavaş bir telefondan açar. Repo planının uyarısı kısa: "demos fail on these."</p>
+    <p>Demo'yu yapan herkes mutlu yolu (happy path) dener: doğru tarih, boş oda, rezervasyon tamam. Değerlendirici ise boş alanı gönderir, olmayan bir tarihi yazar, interneti yavaş bir telefondan açar. Haftalık planın uyarısı kısa: "demos fail on these."</p>
   </div>
   <div class="box box--rule">
-    <span class="box__label">Kural · syllabus §5 Week 11 ve repo planı (weeks/11)</span>
+    <span class="box__label">Kural · syllabus §5 Week 11 ve 11. hafta planı</span>
     <p><strong>Syllabus:</strong> "Development of user interface, basic workflows and system components." Milestone: "Core components demonstrated to the supervisor."</p>
-    <p><strong>Repo planı:</strong></p>
+    <p><strong>Haftalık plan:</strong></p>
     <ul>
       <li>"Implement the wireframes from week 6."</li>
       <li>"The main user workflows end to end."</li>
@@ -560,7 +559,7 @@ COMMIT;            -- 201</code></pre>
       <li>"Responsiveness and basic accessibility."</li>
       <li>"Connect the UI to the API built in week 10."</li>
     </ul>
-    <p>Repo planının deliverable'ları: "Every main workflow clickable end to end", "Error and empty states handled".</p>
+    <p>Haftalık planın deliverable'ları: "Every main workflow clickable end to end", "Error and empty states handled".</p>
   </div>
   <div class="box box--example">
     <span class="box__label">Örnek · RoomFinder'ın "oda listesi" ekranının beş hâli</span>
@@ -589,9 +588,9 @@ COMMIT;            -- 201</code></pre>
       <p><strong>B planı:</strong> Arayüz o gün çalışmazsa aynı istekler hazır bir <code>curl</code> listesiyle terminalden gösterilir; ağ yoksa hepsi yerel makinede, seed'li veritabanıyla. Her şey bir gün önce bu sırayla prova edilir.</p>
       <p>Gösterim bir toplantıda yapılır; M5 bu haftaya düşerse (25 Kasım) formun "Work completed since the last meeting" alanına "core components demonstrated" diye yazılır ve milestone'un kanıtı olur.</p>
     </div></details>
-    <!-- Kaynak: term syllabus s.3 §5 Week 11; weeks/11 Key concepts. Akış uydurma. -->
+    <!-- Kaynak: term syllabus s.3 §5 Week 11; 11. hafta planı Key concepts. Akış uydurma. -->
   </div>
-  <div class="box box--exam" data-exam="w11-workflows"><span class="box__label">weeks/11 Deliverables · ödev sorusu</span>
+  <div class="box box--exam" data-exam="w11-workflows"><span class="box__label">11. hafta planı Deliverables · ödev sorusu</span>
     <p>"Every main workflow clickable end to end" · "Error and empty states handled"</p>
     <p class="src">Not: Bu deliverable'lar repo yazarının planı, hocanın şartı değil. Syllabus Week 11 için konuyu ("Development of user interface, basic workflows and system components") ve "Core components demonstrated to the supervisor" milestone'unu yazıyor.</p>
     <p><strong>Görev:</strong> RoomFinder'ın üç ana iş akışı var: boş oda bulmak, oda rezerve etmek, rezervasyonu iptal etmek. Her akış için tıklama adımlarını ve Week 10 API dokümanındaki her cevabın arayüzde neye dönüştüğünü yaz. Sonra iki deliverable'ın "bitti" sayılma koşulunu yaz.</p>
@@ -612,8 +611,7 @@ COMMIT;            -- 201</code></pre>
         <li>Mesajlar ve tıklama sırası Week 6 wireframe'leriyle uyuşuyor; farklı olan yerin sebebi yazılı.</li>
       </ol>
     </div></details>
-    <!-- Kaynak: weeks/11-ui-development.md Key concepts ve Deliverables; bu sayfanın Week 10 API dokümanı örneği. RoomFinder uydurma. Kod sayımı python3 -I ile kontrol edildi: 3 endpoint, 8 cevap; akışlar sırasıyla [200,400], [200,201,400,404,409], [204,404]. -->
-    <p><a href="https://github.com/AkdenizOS/CSE-491-Senior-Design-Project-I/blob/main/weeks/11-ui-development.md" target="_blank" rel="noopener">Orijinal madde: weeks/11-ui-development.md ↗</a></p>
+    <!-- Kaynak: 11. hafta planı Key concepts ve Deliverables; bu sayfanın Week 10 API dokümanı örneği. RoomFinder uydurma. Kod sayımı python3 -I ile kontrol edildi: 3 endpoint, 8 cevap; akışlar sırasıyla [200,400], [200,201,400,404,409], [204,404]. -->
   </div>
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
@@ -627,7 +625,7 @@ COMMIT;            -- 201</code></pre>
   <div class="quiz" id="q-bt-ui-1">
     <p class="quiz__q">Kullanıcı bir saat seçti, API 200 ve boş bir liste döndü. Arayüz ne göstermeli?</p>
     <button class="quiz__opt">"Bir hata oluştu, tekrar deneyin"<span class="why">Hata yok; istek başarılı. Boş sonuç bir empty state, error state değil.</span></button>
-    <button class="quiz__opt">Hiçbir şey; liste boş kalır<span class="why">Boş ekran kullanıcıya bir şeyin bozuk olduğunu düşündürür. Repo planı "error and empty states handled" diyor.</span></button>
+    <button class="quiz__opt">Hiçbir şey; liste boş kalır<span class="why">Boş ekran kullanıcıya bir şeyin bozuk olduğunu düşündürür. Haftalık plan "error and empty states handled" diyor.</span></button>
     <button class="quiz__opt" data-correct>"Bu saatte boş oda yok" ve başka bir saat seçme yolu<span class="why">Doğru. Empty state durumu söyler ve bir sonraki adımı gösterir.</span></button>
   </div>
 </section>
@@ -640,9 +638,9 @@ COMMIT;            -- 201</code></pre>
     <p>RoomFinder'da arayüz saati <code>"start": "14:00"</code> olarak, Türkiye saatiyle gönderiyor. Backend <code>"start_time"</code> alanını UTC ve ISO 8601 bekliyor. Sonuç: önce 400 (alan adı tutmuyor), alan adı düzelince de rezervasyon üç saat kaymış (Türkiye UTC+3). İki taraf da kendi test'lerinde geçiyordu; hata ikisinin arasındaki sınırda. Integration test tam bu sınırı test eder.</p>
   </div>
   <div class="box box--rule">
-    <span class="box__label">Kural · syllabus §5 Week 12 ve repo planı (weeks/12)</span>
+    <span class="box__label">Kural · syllabus §5 Week 12 ve 12. hafta planı</span>
     <p><strong>Syllabus:</strong> "Integration of system components and preparation of the first working version." Milestone: "Supervisor Meeting 5 (week 12 or 13)."</p>
-    <p><strong>Repo planı:</strong></p>
+    <p><strong>Haftalık plan:</strong></p>
     <ul>
       <li>"Wire the components together; fix the interface mismatches that always appear."</li>
       <li>"Integration tests across component boundaries."</li>
@@ -650,7 +648,7 @@ COMMIT;            -- 201</code></pre>
       <li>"Configuration and secrets handling. Never commit credentials."</li>
       <li>"Tag the first working version."</li>
     </ul>
-    <p>Repo planının deliverable'ları: "All components integrated", "Deployed and reachable", "First version tagged".</p>
+    <p>Haftalık planın deliverable'ları: "All components integrated", "Deployed and reachable", "First version tagged".</p>
     <p>Terimler: <strong>unit test</strong> tek bir fonksiyonu ya da sınıfı tek başına test eder; <strong>integration test</strong> iki ya da daha fazla bileşeni (API + veritabanı, arayüz + API) birlikte; <strong>end-to-end test</strong> kullanıcının yaptığı akışı baştan sona. <strong>Deployment</strong> (dağıtım): sistemi geliştiricinin bilgisayarı dışında, erişilebilir bir yerde çalıştırmak. <strong>Tag</strong>: bir commit'e verilen kalıcı isim (<code>v0.1.0</code>).</p>
   </div>
   <div class="box box--example">
@@ -682,7 +680,7 @@ git push origin v0.1.0</code></pre>
       <li>Integration'ı Week 12'nin son gününe bırakmak. Running skeleton Week 9'dan beri vardıysa Week 12 bir sürpriz değil, bir toparlama haftası olur.</li>
     </ul>
   </div>
-  <div class="box box--exam" data-exam="w12-first-version"><span class="box__label">weeks/12 Deliverables · ödev sorusu</span>
+  <div class="box box--exam" data-exam="w12-first-version"><span class="box__label">12. hafta planı Deliverables · ödev sorusu</span>
     <p>"All components integrated" · "Deployed and reachable" · "First version tagged"</p>
     <p class="src">Not: Bu deliverable'lar repo yazarının planı; syllabus Week 12 için "preparation of the first working version" konusunu ve Meeting 5'i yazıyor.</p>
     <p><strong>Görev:</strong> RoomFinder için <code>v0.1.0</code> tag'inden önce geçilmesi gereken bir "release kontrol listesi" yaz. Her madde neden orada?</p>
@@ -700,7 +698,7 @@ git push origin v0.1.0</code></pre>
         <tr><td><code>git tag -a v0.1.0</code> ve <code>git push origin v0.1.0</code>; GitHub'da release notu: ne çalışıyor, bilinen eksikler</td><td>"First version tagged"; Week 13'teki test'ler bu sürüme karşı yapılır</td></tr>
       </table></div>
     </div></details>
-    <!-- Kaynak: weeks/12 Key concepts ve Deliverables; README.md "How to use this repository" madde 5. -->
+    <!-- Kaynak: 12. hafta planı Key concepts ve Deliverables; README.md "How to use this repository" madde 5. -->
   </div>
   <div class="box box--exam" data-exam="syl2-meeting5"><span class="box__label">Syllabus §2 Meeting 5 · proje sorusu</span>
     <p>"5 · Week 12–13 · Integration and prototype status; testing results; final report, documentation and presentation plan" — Teams son günü: 27 Kasım 2026.</p>
@@ -735,9 +733,9 @@ git push origin v0.1.0</code></pre>
     <p>Week 3'te "başarılı sayılmak için şunu ölçeceğiz" dedin. Week 13'te o ölçümü yaparsın. Repo README'sinin ilk maddesi bu yüzden "Week 3 decides the grade": "Week 13 tests against exactly those, and the final report is graded on whether you met them." Ölçülebilir yazılmış bir criterion'u test etmek bir saat sürer; "hızlı olmalı" diye yazılmış olanı test etmenin yolu yoktur.</p>
   </div>
   <div class="box box--rule">
-    <span class="box__label">Kural · syllabus §5 Week 13 ve repo planı (weeks/13)</span>
+    <span class="box__label">Kural · syllabus §5 Week 13 ve 13. hafta planı</span>
     <p><strong>Syllabus:</strong> "Testing of the preliminary prototype, bug fixing and basic improvements." Milestone: "All five signed meeting forms uploaded."</p>
-    <p><strong>Repo planı:</strong></p>
+    <p><strong>Haftalık plan:</strong></p>
     <ul>
       <li>"Test against the <strong>measurable success criteria</strong> you wrote in week 3. That is what closes the loop."</li>
       <li>"Functional testing, then performance against the non-functional requirements."</li>
@@ -771,10 +769,10 @@ git push origin v0.1.0</code></pre>
       <li>Ortalamayla percentile criterion'u test etmek. Yukarıdaki örnekte ortalama geçiyor, criterion geçmiyor.</li>
       <li>Sonucu görünce criterion'u değiştirmek. Week 3'ün criterion'u proposal'da yazılı; final onunla karşılaştırılır. Değiştirmek gerekiyorsa sebebiyle ve danışmanla, raporda açıkça.</li>
       <li>Performansı kendi laptop'unda, tek kullanıcıyla ölçmek ve bunu söylememek. Ortam (makine, ağ, kaç istek, eşzamanlı mı) procedure'ün parçası.</li>
-      <li>User test'i takım arkadaşıyla yapmak. Sistemi yapan kişi nereye tıklanacağını bilir; repo planı "someone outside the team" diyor.</li>
+      <li>User test'i takım arkadaşıyla yapmak. Sistemi yapan kişi nereye tıklanacağını bilir; haftalık plan "someone outside the team" diyor.</li>
     </ul>
   </div>
-  <div class="box box--exam" data-exam="w13-success-criteria"><span class="box__label">weeks/13 Deliverables · ödev sorusu</span>
+  <div class="box box--exam" data-exam="w13-success-criteria"><span class="box__label">13. hafta planı Deliverables · ödev sorusu</span>
     <p>"Tested against every success criterion"</p>
     <p class="src">Not: Bu deliverable repo yazarının planı. Syllabus Week 13 konusu "Testing of the preliminary prototype, bug fixing and basic improvements"; final değerlendirmesi de proposal'daki success criteria'ya göre yapılır (§3: proposal "the reference document against which the midterm and final deliverables are assessed").</p>
     <p><strong>Görev:</strong> Sensör dashboard'unun Week 3 criterion'u: "The dashboard shows a new reading within 5 seconds of the sensor sending it, for 90% of readings." 10 ölçüm (saniye): 1.2, 2.0, 2.4, 3.1, 3.3, 3.8, 4.1, 4.6, 4.9, 7.5. Test kaydını yaz ve sonucu final report'ta nasıl raporlayacağını söyle.</p>
@@ -788,7 +786,7 @@ git push origin v0.1.0</code></pre>
       <p>9 ölçüm 5 saniyenin altında, %90 gerekiyordu: criterion geçiyor. p90 = 4.9 s, eşiğin hemen altında.</p>
       <p><strong>Raporlama:</strong> "Criterion met (9 of 10 readings under 5 s, p90 = 4.9 s). The margin is small and the sample has only 10 readings from one sensor; one reading took 7.5 s. A larger test with several sensors is planned for Project II." Sınırda geçen bir sonucu bu şekilde yazmak, değerlendirici bulmadan zayıflığı senin söylemen demek.</p>
     </div></details>
-    <!-- Kaynak: weeks/13 Key concepts ve Deliverables; README.md madde 1; term syllabus §3. Sayılar verify_bt.py ile hesaplandı. -->
+    <!-- Kaynak: 13. hafta planı Key concepts ve Deliverables; README.md madde 1; term syllabus §3. Sayılar verify_bt.py ile hesaplandı. -->
   </div>
   <div class="quiz" id="q-bt-test-1">
     <p class="quiz__q">Criterion: "%95'i 200 ms'nin altında". 40 ölçüm aldın; 37'si 200 ms'nin altında. Sonuç?</p>
@@ -806,7 +804,7 @@ git push origin v0.1.0</code></pre>
     <p>Week 13'te test'ler bir sürü sorun çıkarır, zaman ise iki hafta. Hepsini düzeltmeye çalışan grup demo'yu riske atar. Triage, her sorunu üç kutudan birine koymak: demo'dan önce düzelt, known limitation olarak raporla, yeni özellik olarak Project II'ye bırak.</p>
   </div>
   <div class="box box--rule">
-    <span class="box__label">Kural · repo planı (weeks/13) ve syllabus</span>
+    <span class="box__label">Kural · 13. hafta planı ve syllabus</span>
     <p>"Triage: fix what blocks the demo, log the rest as known limitations."</p>
     <p>"Known limitations stated honestly in the report score better than ones the examiner finds."</p>
     <p>Syllabus §6 Continuity: "The project started in CSE 491 continues in Senior Design Project II; the final presentation includes the development plan for the following semester."</p>
@@ -833,7 +831,7 @@ git push origin v0.1.0</code></pre>
       <li>Ne test edilmediğini yazmamak. "100 kullanıcıyla ölçmedik" demek, ölçülmüş gibi görünmekten iyidir.</li>
     </ul>
   </div>
-  <div class="box box--exam" data-exam="w13-known-limitations"><span class="box__label">weeks/13 Deliverables · ödev sorusu</span>
+  <div class="box box--exam" data-exam="w13-known-limitations"><span class="box__label">13. hafta planı Deliverables · ödev sorusu</span>
     <p>"Blocking bugs fixed" · "Known limitations written down"</p>
     <p class="src">Not: Bu deliverable'lar repo yazarının planı; syllabus Week 13 için "bug fixing and basic improvements" diyor.</p>
     <p><strong>Görev:</strong> Bölüm 9'daki S2 başarısız oldu (15/20, p95 = 260 ms). Grup sebebi buldu: her istek veritabanına yeni bir bağlantı açıyor; connection pool eklemek iki gün sürer, demo'ya üç gün var. Triage kararını ver ve final report'un "Known limitations" bölümüne girecek paragrafı yaz.</p>
@@ -844,7 +842,7 @@ git push origin v0.1.0</code></pre>
       <p><strong>Paragraf:</strong> "Success criterion S2 (95% of booking requests answered in under 200 ms) was not met. In 20 requests to the deployed server, 15 (75%) were under 200 ms and the 95th percentile was 260 ms. Profiling showed that each request opens a new database connection. A connection pool is the planned fix and is the first item of the Project II plan. Load with many concurrent users was not measured."</p>
       <p>Son cümle "ne ölçülmedi"yi söylüyor; değerlendiricinin soracağı ilk soruyu peşinen cevaplıyor.</p>
     </div></details>
-    <!-- Kaynak: weeks/13 Key concepts ve Deliverables; term syllabus §6 Continuity. Senaryo uydurma. -->
+    <!-- Kaynak: 13. hafta planı Key concepts ve Deliverables; term syllabus §6 Continuity. Senaryo uydurma. -->
   </div>
   <div class="quiz" id="q-bt-tri-1">
     <p class="quiz__q">Demo'ya iki gün var. Deploy edilen sürümde login çalışmıyor, localhost'ta çalışıyor. Triage?</p>
@@ -899,7 +897,7 @@ git push origin v0.1.0</code></pre>
       </table></div>
       <p>Report structure ve references final report'un konusu; <a href="final-and-demo.html">Final report, demo ve defence</a> dersinde.</p>
     </div></details>
-    <!-- Kaynak: term syllabus s.3 Evaluation criteria 4–5; weeks/14 (README ve repository beklentisi). -->
+    <!-- Kaynak: term syllabus s.3 Evaluation criteria 4–5; 14. hafta planı (README ve repository beklentisi). -->
   </div>
   <div class="box box--exam" data-exam="syl6-ai-every-line"><span class="box__label">Syllabus §6 Academic integrity · proje sorusu</span>
     <p>"The use of AI assistants is permitted for support, but it must be declared in the report, and students remain fully responsible for, and must be able to explain in the defence, every line of the submitted work."</p>
@@ -936,16 +934,16 @@ git push origin v0.1.0</code></pre>
     <button class="quiz__opt">Tek grup repository'sinde; grup lideri herkesin değişikliklerini kendi Git kimliğiyle commit eder ve push eder<span class="why">Commit'leri lider yazdığı için author hep o olur; öteki üyelerin katkısı geçmişte görünmez ve kanıtlanamaz (§4). Fark şurada: başkasının yazdığı commit'leri push etmek author'ı değiştirmez, ama commit'i lider oluşturursa geçmiş sadece lideri gösterir.</span></button>
   </div>
   <div class="quiz" id="q-bt-final-2">
-    <p class="quiz__q">Hangisi syllabus'un değil, repodaki haftalık planın (weeks/*.md) önerisi?</p>
+    <p class="quiz__q">Hangisi syllabus'un değil, haftalık planın önerisi?</p>
     <button class="quiz__opt">Repository link submitted on MS Teams (Week 10)<span class="why">Bu syllabus §5'teki Week 10 milestone'u.</span></button>
-    <button class="quiz__opt" data-correct>CI green by the end of Week 9<span class="why">Doğru. "Repository created, skeleton runs, CI green, every member has pushed once" weeks/09'un deliverable'ı; syllabus CI'dan söz etmiyor.</span></button>
+    <button class="quiz__opt" data-correct>CI green by the end of Week 9<span class="why">Doğru. "Repository created, skeleton runs, CI green, every member has pushed once" 9. hafta planının deliverable'ı; syllabus CI'dan söz etmiyor.</span></button>
     <button class="quiz__opt">All five signed meeting forms uploaded (Week 13)<span class="why">Bu syllabus §5'teki Week 13 milestone'u.</span></button>
   </div>
   <div class="quiz" id="q-bt-final-3">
     <p class="quiz__q">Week 13'te bir success criterion tutmadı ve düzeltmeye zaman yok. En iyi hareket?</p>
     <button class="quiz__opt">Criterion'u ölçülen sonuca göre yeniden yazmak<span class="why">Criterion proposal'da yazılı ve final ona göre değerlendirilir. Sessizce değiştirmek, değerlendiricinin bulacağı bir tutarsızlık.</span></button>
     <button class="quiz__opt">Raporda o criterion'dan hiç söz etmemek<span class="why">"Known limitations stated honestly in the report score better than ones the examiner finds." Değerlendirici proposal'la karşılaştırınca bulur.</span></button>
-    <button class="quiz__opt" data-correct>Ölçümü, sonucu, bilinen sebebi ve Project II'deki çözüm planını known limitation olarak yazmak<span class="why">Doğru. Weeks/13'ün triage kuralı ve §6 Continuity birlikte.</span></button>
+    <button class="quiz__opt" data-correct>Ölçümü, sonucu, bilinen sebebi ve Project II'deki çözüm planını known limitation olarak yazmak<span class="why">Doğru. 13. hafta planının triage kuralı ve §6 Continuity birlikte.</span></button>
   </div>
   <div class="quiz" id="q-bt-final-4">
     <p class="quiz__q">Meeting 4'ün odağı hangisi ve formu en geç ne zaman Teams'te olmalı?</p>
@@ -1008,7 +1006,7 @@ git push origin v0.1.0</code></pre>
       h += `<p><span class="w-build-and-test-tag syl">Milestone</span>${MS[f.n - 1]}</p>`;
       f.wins.forEach(o => { h += `<p><span class="w-build-and-test-tag">Pencere</span>Meeting ${o.m} önerilen haftalar: ${o.d.win.join(" or ")}; Teams son günü ${fmt(o.d.ms)} (Week ${weekOf(o.d.ms)})</p>`; });
       f.dues.forEach(d => { h += `<p><span class="w-build-and-test-tag">Teams</span><b>${fmt(d.ms)} Cuma:</b> ${d.t}</p>`; });
-      h += `<p><span class="w-build-and-test-tag plan">Repo planı</span>${W[f.n].plan}</p></div>`;
+      h += `<p><span class="w-build-and-test-tag plan">Haftalık plan</span>${W[f.n].plan}</p></div>`;
       el.innerHTML = h;
     }
   });
@@ -1289,7 +1287,7 @@ git push origin v0.1.0</code></pre>
 (function () {
   const CAT = { fix: "Demo'dan önce düzelt", lim: "Known limitation", p2: "Project II: yeni özellik" };
   const ITEMS = [
-    { s: "Rezervasyon formunda bitiş saati boş bırakılınca sayfa 500 hatası veriyor.", a: "fix", r: "Ana workflow'da ve demo'da kolayca tetiklenir; weeks/11: \"Input validation and error states — demos fail on these.\"", lim: "Submitting a booking without an end time returns a server error instead of a validation message." },
+    { s: "Rezervasyon formunda bitiş saati boş bırakılınca sayfa 500 hatası veriyor.", a: "fix", r: "Ana workflow'da ve demo'da kolayca tetiklenir; 11. hafta planı: \"Input validation and error states — demos fail on these.\"", lim: "Submitting a booking without an end time returns a server error instead of a validation message." },
     { s: "Deploy edilen sunucuda login çalışmıyor; sadece localhost'ta çalışıyor.", a: "fix", r: "Demo deploy edilen sürümden yapılacak ve login bütün akışların kapısı.", lim: "Login works only on a local installation, not on the deployed server." },
     { s: "Oda listesi 200 odadan sonra yavaşlıyor (p95 900 ms). Prototipte 12 oda var; criterion 50 oda için yazıldı ve geçiyor.", a: "lim", r: "Demo'yu ve criterion'u bozmuyor ama gerçek bir sınır; dürüstçe yazılır.", lim: "Room listing slows down beyond about 200 rooms (p95 900 ms); the prototype and its success criterion use at most 50 rooms." },
     { s: "Ekran okuyucu, takvim ızgarasındaki boş hücreleri okumuyor.", a: "lim", r: "Basic accessibility'nin bir eksiği; demo'yu bozmuyor. Raporda belirtilir, Project II'de düzeltilir.", lim: "Empty cells in the calendar grid are not announced by screen readers." },

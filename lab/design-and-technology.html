@@ -32,7 +32,7 @@
           <div class="lesson-head__meta"><span class="chip">Weeks 6–7</span><span class="chip chip--exam">Meeting 3 · ara rapor</span><span class="chip">Criterion 3</span><span class="src">~60 dk · 12 bölüm</span></div>
           <h1>System design ve technology selection</h1>
           <p class="lead">Proposal'da projenin <em>ne</em> yapacağını yazdın. Week 6 ve 7 <em>nasıl</em> yapılacağını sorar: hangi component'ler var, birbirleriyle nasıl konuşuyorlar, sistem hangi veriyi saklıyor, kullanıcı hangi ekranlardan geçiyor ve bunların hepsi hangi araçlarla kurulacak. Bu derste her birini küçük bir örnek projede kuracak, her kararın nedenini yazmayı öğreneceksin. Ara rapor ve Meeting 3 tam olarak bunları ister.</p>
-          <!-- Kaynak: resources/2026-2027-fall/CSE491_Senior_Design_Project_I_Syllabus_Fall_2026-2027.pdf §2 (Meeting 3), §3 (Method and technology plan), §4 (criterion 3, midterm), §5 (Weeks 6–8), §6 (licence-compatible, AI, defence) · resources/CSE491-syllabus.pdf (Hafta 6–7, Ders İçeriği, Ö03) · weeks/06-system-design.md · weeks/07-technology-selection.md · weeks/02, 05, 08, 09, 11, 14 (ilgili satırlar) · course-info.md sözlüğü · proposal şablonu §6 (yalnızca başlık ve alan adları). Örnek projeler uydurmadır. -->
+          <!-- Kaynak: resources/2026-2027-fall/CSE491_Senior_Design_Project_I_Syllabus_Fall_2026-2027.pdf §2 (Meeting 3), §3 (Method and technology plan), §4 (criterion 3, midterm), §5 (Weeks 6–8), §6 (licence-compatible, AI, defence) · resources/CSE491-syllabus.pdf (Hafta 6–7, Ders İçeriği, Ö03) · 6. hafta planı · 7. hafta planı · 2. hafta planı, 05, 08, 09, 11, 14 (ilgili satırlar) · course-info.md sözlüğü · proposal şablonu §6 (yalnızca başlık ve alan adları). Örnek projeler uydurmadır. -->
         </header>
 
 <article class="lesson">
@@ -60,7 +60,7 @@
     <li><strong>Proposal §3 tablosu</strong> zaten "Method and technology plan" satırında <em>"Proposed approach, system architecture outline, candidate technologies and development environment"</em> istemişti. Orada <em>candidate</em> (aday) yazdın; Week 7'de karar verilir.</li>
     <li><strong>Midterm report and presentation</strong> (Week 8, %20): "architectural design, technology selection" bu raporun iki başlığıdır.</li>
     <li><strong>Evaluation criterion 3</strong> (§4): <em>"Soundness of the system architecture, data model and technology selection, and the justification given for them."</em></li>
-    <li><strong>Final report ve technical documentation</strong> (weeks/14): "architecture, API reference, data model, deployment guide".</li>
+    <li><strong>Final report ve technical documentation</strong> (14. hafta planı): "architecture, API reference, data model, deployment guide".</li>
   </ul>
   <div class="table-wrap"><table>
     <tr><th>Week</th><th>Tarih (2026)</th><th>Bu derste ilgili olay</th></tr>
@@ -69,7 +69,7 @@
     <tr><td>8</td><td>2–8 Nov</td><td>Midterm report + presentation</td></tr>
   </table></div>
   <p class="src">Not: Hafta tarihleri repoda yazmıyor. "Week 5 = 18 Oct 2026" (proposal deadline'ı) bilgisinden geriye sayıldı: Week 1 = 14 Sep (Pazartesi). Meeting 3 tarihi ders reposunun README'sinden. Kesin gün için Teams duyurusuna bak.</p>
-  <!-- Kaynak: syllabus §2 tablo satırı 3, §3 tablo, §4 criteria 3. madde, §5 Week 6–8 · resmî syllabus Ders Konuları 6–7, Ders İçeriği · README Grading (Meeting 3 Oct 30) · weeks/14. Tarihler python ile hesaplandı. -->
+  <!-- Kaynak: syllabus §2 tablo satırı 3, §3 tablo, §4 criteria 3. madde, §5 Week 6–8 · resmî syllabus Ders Konuları 6–7, Ders İçeriği · README Grading (Meeting 3 Oct 30) · 14. hafta planı. Tarihler python ile hesaplandı. -->
   <h3>Sözlük</h3>
   <div class="table-wrap"><table>
     <tr><th>Türkçe</th><th>English</th><th>Türkçe</th><th>English</th></tr>
@@ -83,7 +83,7 @@
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
-      <li>Teknolojiyi tasarımdan önce seçmek. weeks/02 bunu açıkça söyler: <em>"The engineering problem must be stated before the technology is chosen."</em> "React öğrenmek istiyoruz, bir proje bulalım" ters sıradır.</li>
+      <li>Teknolojiyi tasarımdan önce seçmek. 2. hafta planı bunu açıkça söyler: <em>"The engineering problem must be stated before the technology is chosen."</em> "React öğrenmek istiyoruz, bir proje bulalım" ters sıradır.</li>
       <li>Proposal'daki aday teknolojileri karar sanmak. Week 7 milestone'u danışmanla <em>agreed</em> (uzlaşılmış) bir stack ister; tek başına yazdığın liste bunu karşılamaz.</li>
       <li>Tasarımı Week 8 raporunu yazarken yapmak. Rapor tasarımı anlatır, tasarımın kendisi Week 6–7'de ve Meeting 3'te konuşulmuş olmalı.</li>
     </ul>
@@ -102,7 +102,7 @@
   <h2>Architecture: component'ler ve nasıl konuştukları</h2>
   <div class="box box--intuition">
     <span class="box__label">Sezgi · tanım</span>
-    <p>weeks/06 architecture'ı tek cümleyle tanımlar: <em>"components and how they talk"</em>. Bir component, sistemin tek bir işten sorumlu parçasıdır. "Nasıl konuştukları" ise o parçalar arasındaki <strong>interface</strong>'tir: kim kimi çağırıyor, ne gönderiyor, ne geri alıyor.</p>
+    <p>6. hafta planı architecture'ı tek cümleyle tanımlar: <em>"components and how they talk"</em>. Bir component, sistemin tek bir işten sorumlu parçasıdır. "Nasıl konuştukları" ise o parçalar arasındaki <strong>interface</strong>'tir: kim kimi çağırıyor, ne gönderiyor, ne geri alıyor.</p>
   </div>
   <p>Bu dersin boyunca tek bir uydurma örnek proje kullanacağız: <strong>kampüs oda rezervasyon uygulaması</strong>. Öğrenciler boş bir çalışma odasını bulup belli bir saat aralığı için ayırır. Üç kişilik bir ekip bir dönemde prototipini çıkaracak. Proposal'daki requirement'lar şöyle olsun:</p>
   <div class="table-wrap"><table>
@@ -137,7 +137,7 @@
       <tr><td>Notifier</td><td>Onay e-postası gönderir</td><td><code>sendConfirmation(booking)</code></td><td>SMTP sunucusu</td><td>FR-5</td></tr>
       <tr><td>Data access</td><td>SQL sorgularını ve transaction'ları yürütür</td><td>repository function'ları</td><td>Database</td><td>NFR-2</td></tr>
     </table></div>
-    <p>Son sütun bir <strong>traceability</strong> kontrolüdür. weeks/05 her requirement'ın <em>"maps to a component and a test"</em> olmasını ister. Hiçbir component'e düşmeyen requirement unutulmuştur; hiçbir requirement'a hizmet etmeyen component fazladır.</p>
+    <p>Son sütun bir <strong>traceability</strong> kontrolüdür. 5. hafta planı her requirement'ın <em>"maps to a component and a test"</em> olmasını ister. Hiçbir component'e düşmeyen requirement unutulmuştur; hiçbir requirement'a hizmet etmeyen component fazladır.</p>
   </div>
   <div class="box box--example">
     <span class="box__label">Örnek · component'in içindeki algoritma</span>
@@ -145,7 +145,7 @@
     $$[s_1, e_1) \cap [s_2, e_2) \neq \emptyset \iff s_1 &lt; e_2 \ \text{ve}\ s_2 &lt; e_1$$
     <p>10:00–12:00 ile 11:00–13:00 çakışır ($10 &lt; 13$, $11 &lt; 12$). 10:00–12:00 ile 12:00–14:00 çakışmaz, çünkü $12 &lt; 12$ yanlıştır: biri 12'de çıkar, öbürü 12'de girer. 09:00–15:00 ile 10:00–11:00 çakışır (biri öbürünün içinde). Bu tek satırlık kural tasarım dokümanına yazılır, çünkü test'i de buradan çıkar.</p>
   </div>
-  <!-- Kaynak: weeks/06 Key concepts ("components and how they talk", "Component responsibilities and interfaces") · weeks/05 traceability · resmî syllabus Ders İçeriği "algoritma". Örnek proje ve requirement'lar uydurma; çakışma örnekleri python ile kontrol edildi. -->
+  <!-- Kaynak: 6. hafta planı Key concepts ("components and how they talk", "Component responsibilities and interfaces") · 5. hafta planı traceability · resmî syllabus Ders İçeriği "algoritma". Örnek proje ve requirement'lar uydurma; çakışma örnekleri python ile kontrol edildi. -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -156,7 +156,7 @@
   </div>
   <div class="quiz" id="q-components">
     <p class="quiz__q">Bir ekip architecture bölümüne sadece şu cümleyi yazmış: "Frontend React, backend Django, veritabanı PostgreSQL." Eksik olan ne?</p>
-    <button class="quiz__opt">Hiçbir şey; architecture zaten kullanılan teknolojilerdir<span class="why">Teknoloji listesi stack'tir. weeks/06 architecture'ı "components and how they talk" diye tanımlar; component'lerin sorumluluğu ve aralarındaki interface yok.</span></button>
+    <button class="quiz__opt">Hiçbir şey; architecture zaten kullanılan teknolojilerdir<span class="why">Teknoloji listesi stack'tir. 6. hafta planı architecture'ı "components and how they talk" diye tanımlar; component'lerin sorumluluğu ve aralarındaki interface yok.</span></button>
     <button class="quiz__opt" data-correct>Component'lerin sorumlulukları ve aralarındaki interface'ler (kim kimi, ne ile çağırıyor)<span class="why">Doğru. Aynı stack ile çok farklı architecture'lar kurulabilir. Okuyucu hangi parçanın hangi requirement'ı karşıladığını ve nasıl haberleştiklerini görmeli.</span></button>
     <button class="quiz__opt">Versiyon numaraları<span class="why">Versiyonlar technology seçiminin ve development environment'ın konusu. Onları eklemek de stack'i architecture'a çevirmez.</span></button>
   </div>
@@ -165,7 +165,7 @@
 <!-- 3 -->
 <section class="lsec" id="styles" data-min="6">
   <h2>Architecture style seçmek ve gerekçelendirmek</h2>
-  <p>weeks/06: <em>"Monolith, client-server, microservices, layered — pick one and justify it."</em> Style, component'lerin genel yerleşim kalıbıdır. Bunlara veriyi aşama aşama işleyen projelerde sık görülen <strong>pipeline</strong> style'ını da ekleyelim.</p>
+  <p>6. hafta planı: <em>"Monolith, client-server, microservices, layered — pick one and justify it."</em> Style, component'lerin genel yerleşim kalıbıdır. Bunlara veriyi aşama aşama işleyen projelerde sık görülen <strong>pipeline</strong> style'ını da ekleyelim.</p>
   <div class="box box--rule">
     <span class="box__label">Kural · beş style</span>
     <div class="table-wrap"><table>
@@ -218,7 +218,7 @@
     <ul class="w-design-and-technology-checks" id="dt-just-out" aria-live="polite"></ul>
   </div>
   <p class="src">Puanlar bu derste kurulan basit bir kural tablosundan gelir, resmî bir ölçüt değildir. Amacı, her cevabın hangi style'ı neden öne çıkardığını görmen.</p>
-  <!-- Kaynak: weeks/06 ("Monolith, client-server, microservices, layered — pick one and justify it"). Pipeline style'ı plan tarafından eklendi; puan tablosu bu dersin kendi kuralı, python ile üç hazır senaryo için kontrol edildi (oda: layered 6, monolith 5, client-server 3; sensör: pipeline 6, monolith 5; büyük: microservices 4). -->
+  <!-- Kaynak: 6. hafta planı ("Monolith, client-server, microservices, layered — pick one and justify it"). Pipeline style'ı plan tarafından eklendi; puan tablosu bu dersin kendi kuralı, python ile üç hazır senaryo için kontrol edildi (oda: layered 6, monolith 5, client-server 3; sensör: pipeline 6, monolith 5; büyük: microservices 4). -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -282,7 +282,7 @@ Room N-N Equipment : içerir</textarea>
     <h4>Çıkan schema</h4>
     <div class="w-design-and-technology-out" id="dt-er-schema"></div>
   </div>
-  <!-- Kaynak: weeks/06 ("Data model: entities, relationships, an ER diagram; schema design") · proposal şablonu §6 ("data model or data sources", kendi cümlelerimle) · course-info.md (varlık-ilişki diyagramı). ER→schema kuralları standart ilişkisel tasarım. -->
+  <!-- Kaynak: 6. hafta planı ("Data model: entities, relationships, an ER diagram; schema design") · proposal şablonu §6 ("data model or data sources", kendi cümlelerimle) · course-info.md (varlık-ilişki diyagramı). ER→schema kuralları standart ilişkisel tasarım. -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -302,7 +302,7 @@ Room N-N Equipment : içerir</textarea>
 <!-- 5 -->
 <section class="lsec" id="uml" data-min="5">
   <h2>UML: class, sequence ve component diagram</h2>
-  <p>weeks/06: <em>"UML where it helps: class, sequence, component diagrams."</em> Anahtar kelime <strong>where it helps</strong>. UML çizmek için UML çizilmez; her diyagram tek bir soruyu cevaplar.</p>
+  <p>6. hafta planı: <em>"UML where it helps: class, sequence, component diagrams."</em> Anahtar kelime <strong>where it helps</strong>. UML çizmek için UML çizilmez; her diyagram tek bir soruyu cevaplar.</p>
   <div class="box box--rule">
     <span class="box__label">Kural · hangi diyagram hangi soruya</span>
     <div class="table-wrap"><table>
@@ -322,7 +322,7 @@ Room N-N Equipment : içerir</textarea>
     </div>
     <div class="w-design-and-technology-seq" id="dt-seq"></div>
   </div>
-  <!-- Kaynak: weeks/06 ("UML where it helps: class, sequence, component diagrams"). Senaryo uydurma örnek projeden. -->
+  <!-- Kaynak: 6. hafta planı ("UML where it helps: class, sequence, component diagrams"). Senaryo uydurma örnek projeden. -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -342,14 +342,14 @@ Room N-N Equipment : içerir</textarea>
 <!-- 6 -->
 <section class="lsec" id="ui" data-min="5">
   <h2>UI approach: wireframe ve main user flow</h2>
-  <p>weeks/06: <em>"UI approach: wireframes and the main user flows. Sketches, not final visuals."</em> Wireframe, ekranın iskeletidir: hangi bilgi nerede, hangi kontrol ne yapar, buton nereye götürür. Renk, font ve logo yoktur.</p>
+  <p>6. hafta planı: <em>"UI approach: wireframes and the main user flows. Sketches, not final visuals."</em> Wireframe, ekranın iskeletidir: hangi bilgi nerede, hangi kontrol ne yapar, buton nereye götürür. Renk, font ve logo yoktur.</p>
   <div class="box box--rule">
     <span class="box__label">Kural · wireframe'de olan, olmayan</span>
     <div class="table-wrap"><table>
       <tr><th>Wireframe gösterir</th><th>Wireframe göstermez</th></tr>
       <tr><td>Ekrandaki bilgi ve alanlar, butonlar, ekranlar arası geçiş, boş durum ve hata mesajı</td><td>Renk, tipografi, ikonlar, gerçek görseller, animasyon</td></tr>
     </table></div>
-    <p><strong>Main user flow</strong>, kullanıcının bir hedefe ulaşmak için geçtiği ekran dizisidir. Her ekranın altına hangi requirement'a hizmet ettiğini yaz; hata dalını da çiz. Week 11'de bu wireframe'ler uygulanacak (weeks/11: <em>"Implement the wireframes from week 6"</em>) ve aynı dosya <em>"Input validation and error states — demos fail on these"</em> diye uyarır. Hata durumunu wireframe'de düşünmediysen demoda düşünürsün.</p>
+    <p><strong>Main user flow</strong>, kullanıcının bir hedefe ulaşmak için geçtiği ekran dizisidir. Her ekranın altına hangi requirement'a hizmet ettiğini yaz; hata dalını da çiz. Week 11'de bu wireframe'ler uygulanacak (11. hafta planı: <em>"Implement the wireframes from week 6"</em>) ve aynı dosya <em>"Input validation and error states — demos fail on these"</em> diye uyarır. Hata durumunu wireframe'de düşünmediysen demoda düşünürsün.</p>
   </div>
   <div class="box box--example">
     <span class="box__label">Örnek · oda rezervasyonunun üç ekranı</span>
@@ -387,7 +387,7 @@ Room N-N Equipment : içerir</textarea>
     </div>
     <p><strong>Main user flow:</strong> Oda ara → listeden oda seç → Oda detayı → Onayla → (başarılı) e-posta + Rezervasyonlarım; (çakışma) aynı ekranda hata ve boş saat önerisi → başka saat seç.</p>
   </div>
-  <div class="box box--exam" data-exam="repo-w06-deliverable"><span class="box__label">weeks/06 deliverable (repo planı) · proje sorusu</span>
+  <div class="box box--exam" data-exam="repo-w06-deliverable"><span class="box__label">6. hafta planı deliverable · proje sorusu</span>
     <p>"Draw the architecture diagram, the ER diagram, and wireframes for the three main screens"</p>
     <p class="src">Not: Bu madde ders reposunu hazırlayan öğrencinin haftalık planından, danışmanın ya da dersin resmî şartı değil. Syllabus Week 6 için sadece "architecture, main components, data model and user interface approach" der; ekran sayısı vermez. Ana akışın kaç ekran gerektirdiğine göre sayıyı sen belirle.</p>
     <details class="hint"><summary>İpucu 1</summary><div><p>Sırayla git: önce requirement listesinden component'leri çıkar (Bölüm 2), sonra component'lerin sakladığı veriden entity'leri (Bölüm 4), en son kullanıcının ana akışından ekranları. Her çizimin altına hangi FR/NFR'a hizmet ettiğini yaz.</p></div></details>
@@ -403,9 +403,8 @@ Room N-N Equipment : içerir</textarea>
       <p><strong>3. Wireframe'ler:</strong> yukarıdaki üç ekran (Oda ara, Oda detayı, Rezervasyonlarım), her birinde boş ve hata durumu, altında FR numarası; ekranlar arası akış ok ile.</p>
       <p><strong>Teslim biçimi:</strong> üçü de Meeting 3'e götürülür ve ara raporun "architectural design" kısmına figür olarak girer. Kaynak dosyalarını (draw.io, Excalidraw ya da benzeri) repo'da sakla ki Week 12'de güncelleyebilesin.</p>
     </div></details>
-    <p class="src"><a href="https://github.com/AkdenizOS/CSE-491-Senior-Design-Project-I/blob/main/weeks/06-system-design.md" target="_blank" rel="noopener">Orijinal plan: weeks/06-system-design.md</a></p>
   </div>
-  <!-- Kaynak: weeks/06 Key concepts ve Deliverables · weeks/11 ("Implement the wireframes from week 6", "Input validation and error states — demos fail on these"). -->
+  <!-- Kaynak: 6. hafta planı Key concepts ve Deliverables · 11. hafta planı ("Implement the wireframes from week 6", "Input validation and error states — demos fail on these"). -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -416,8 +415,8 @@ Room N-N Equipment : içerir</textarea>
   </div>
   <div class="quiz" id="q-ui">
     <p class="quiz__q">Bir ekip Week 6'da wireframe yerine renkli, logolu, son hâline yakın ekran tasarımları hazırlamış ama hata durumları yok. En doğru değerlendirme hangisi?</p>
-    <button class="quiz__opt">Daha iyi; final görsel her zaman wireframe'den üstündür<span class="why">weeks/06 tam tersini söyler: "Sketches, not final visuals." Görsel cila, akış ve hata durumu eksiğini kapatmaz.</span></button>
-    <button class="quiz__opt" data-correct>Zaman yanlış yere gitmiş: önce akış ve hata durumları gösterilmeliydi, görseller sonra<span class="why">Doğru. Week 6'nın sorusu "kullanıcı hangi ekranlardan, hangi hatalarla geçiyor"dur. weeks/11 da demoların hata durumlarında çöktüğünü hatırlatır.</span></button>
+    <button class="quiz__opt">Daha iyi; final görsel her zaman wireframe'den üstündür<span class="why">6. hafta planı tam tersini söyler: "Sketches, not final visuals." Görsel cila, akış ve hata durumu eksiğini kapatmaz.</span></button>
+    <button class="quiz__opt" data-correct>Zaman yanlış yere gitmiş: önce akış ve hata durumları gösterilmeliydi, görseller sonra<span class="why">Doğru. Week 6'nın sorusu "kullanıcı hangi ekranlardan, hangi hatalarla geçiyor"dur. 11. hafta planı da demoların hata durumlarında çöktüğünü hatırlatır.</span></button>
     <button class="quiz__opt">Sorun yok, hata durumları kodlama sırasında kendiliğinden ortaya çıkar<span class="why">Ortaya çıkar, ama demo sırasında. Tasarımda düşünülmeyen hata durumu, Week 11–13'te plansız iş olarak döner.</span></button>
   </div>
 </section>
@@ -425,7 +424,7 @@ Room N-N Equipment : içerir</textarea>
 <!-- 7 -->
 <section class="lsec" id="decisions" data-min="5">
   <h2>Her karar için yazılı bir neden</h2>
-  <p>weeks/06: <em>"Design decisions need a recorded reason — the report asks for the why."</em> Proposal şablonunun 6. bölümü de her önemli seçimin gerekçesini, yani neden bir alternatif değil de bunun seçildiğini sorar. Bu nedenleri karar anında yazmazsan, iki ay sonra raporu yazarken hatırlamazsın.</p>
+  <p>6. hafta planı: <em>"Design decisions need a recorded reason — the report asks for the why."</em> Proposal şablonunun 6. bölümü de her önemli seçimin gerekçesini, yani neden bir alternatif değil de bunun seçildiğini sorar. Bu nedenleri karar anında yazmazsan, iki ay sonra raporu yazarken hatırlamazsın.</p>
   <div class="box box--rule">
     <span class="box__label">Kural · karar kaydı (Architecture Decision Record, ADR)</span>
     <p>Yazılım ekiplerinde yaygın bir kalıp: her önemli karar için yarım sayfalık, numaralı bir kayıt.</p>
@@ -450,7 +449,7 @@ Room N-N Equipment : içerir</textarea>
   </div>
   <div class="box box--rule">
     <span class="box__label">Kural · rapordaki design bölümünün iskeleti</span>
-    <p>Final report weeks/14'te "problem, literature, requirements, design, implementation, testing…" diye sıralanır. "Design" kısmını şu sırayla yazmak okuyucuyu kaybetmez:</p>
+    <p>Final report 14. hafta planında "problem, literature, requirements, design, implementation, testing…" diye sıralanır. "Design" kısmını şu sırayla yazmak okuyucuyu kaybetmez:</p>
     <ol>
       <li>Design principles (iki üç cümle: bu sistemde neye öncelik verdik?)</li>
       <li>Architecture (diagram + style gerekçesi + component tablosu)</li>
@@ -460,7 +459,7 @@ Room N-N Equipment : içerir</textarea>
       <li>Design decisions and alternatives (ADR'lerin özeti)</li>
     </ol>
   </div>
-  <!-- Kaynak: weeks/06 son madde · proposal şablonu §6 (gerekçe isteği, kendi cümlelerimle) · weeks/14 Final report sırası · syllabus §6 (defence'ta her satırı açıklayabilmek). ADR kalıbı genel yazılım mühendisliği pratiği. Örnek uydurma; PostgreSQL EXCLUDE constraint gerçek bir özellik (aynı room_id eşitliği için btree_gist eklentisi gerekir). -->
+  <!-- Kaynak: 6. hafta planı son madde · proposal şablonu §6 (gerekçe isteği, kendi cümlelerimle) · 14. hafta planı Final report sırası · syllabus §6 (defence'ta her satırı açıklayabilmek). ADR kalıbı genel yazılım mühendisliği pratiği. Örnek uydurma; PostgreSQL EXCLUDE constraint gerçek bir özellik (aynı room_id eşitliği için btree_gist eklentisi gerekir). -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -481,7 +480,7 @@ Room N-N Equipment : içerir</textarea>
 <section class="lsec" id="tech-criteria" data-min="6">
   <h2>Technology selection: requirement'lara göre, modaya göre değil</h2>
   <div class="box box--rule">
-    <span class="box__label">Kural · weeks/07</span>
+    <span class="box__label">Kural · 7. hafta planı</span>
     <p><em>"Choose against the requirements, not against fashion."</em> Altı ölçüt:</p>
     <div class="table-wrap"><table>
       <tr><th>Criterion</th><th>Sorulacak soru</th></tr>
@@ -514,7 +513,7 @@ Room N-N Equipment : içerir</textarea>
     </table></div>
     <p>PostgreSQL: $3\cdot4 + 2\cdot5 + 2\cdot5 + 2\cdot4 + 2\cdot5 + 1\cdot5 = 12+10+10+8+10+5 = 55$. SQLite'tan farkı 5 puan: 4'ü deployment'tan (birçok kullanıcının aynı anda yazdığı bir web sunucusunda SQLite tek yazara izin verdiği için 2 aldı), 1'i community'den. Hiçbir ağırlığı tek başına 0 ile 5 arasında değiştirmek kazananı değiştirmiyor; yani karar sağlam. MongoDB'nin licence puanı düşük, çünkü SSPL lisansını okumak ve projenin ileride nasıl dağıtılacağını düşünmek gerekiyor; ayrıca ekipte bilen az.</p>
   </div>
-  <!-- Kaynak: weeks/07 Key concepts. Weighted matrix yöntemi bu dersin önerisi; puanlar uydurma örnek, hesaplar python ile kontrol edildi (55/50/40, %91.7/83.3/66.7, tek ağırlık 0–5 aralığında değişince kazanan değişmiyor). -->
+  <!-- Kaynak: 7. hafta planı Key concepts. Weighted matrix yöntemi bu dersin önerisi; puanlar uydurma örnek, hesaplar python ile kontrol edildi (55/50/40, %91.7/83.3/66.7, tek ağırlık 0–5 aralığında değişince kazanan değişmiyor). -->
   <h3>Karar matrisi</h3>
   <p class="w-design-and-technology-guess"><b>Önce tahmin et:</b> Familiarity ağırlığını 3'ten 0'a indirirsen PostgreSQL ile SQLite arasındaki fark büyür mü, küçülür mü, aynı mı kalır? Deployment ağırlığını 0 yaparsan?</p>
   <div class="w-design-and-technology-box w-design-and-technology-mx" id="dt-mx">
@@ -528,10 +527,10 @@ Room N-N Equipment : içerir</textarea>
     <h4>"Layer / component · Technology or tool · Reason for the choice" satırı</h4>
     <div class="w-design-and-technology-out" id="dt-mx-row"></div>
   </div>
-  <div class="box box--exam" data-exam="repo-w07-decision-table"><span class="box__label">weeks/07 deliverable (repo planı) · proje sorusu</span>
+  <div class="box box--exam" data-exam="repo-w07-decision-table"><span class="box__label">7. hafta planı deliverable · proje sorusu</span>
     <p>"Write a decision table: each choice, two alternatives considered, the reason"</p>
     <p class="src">Not: Bu madde ders reposunu hazırlayan öğrencinin haftalık planından, resmî bir şart değil. Resmî olan Week 7 milestone'u (stack'in danışmanla uzlaşılması) ve criterion 3'teki "justification".</p>
-    <details class="hint"><summary>İpucu 1</summary><div><p>Satırlar weeks/07'deki katmanlar: language, framework, database, hosting, CI, testing tools. Projende ayrı bir frontend varsa onu da ekle. Her satırda: seçim, iki alternatif, neden.</p></div></details>
+    <details class="hint"><summary>İpucu 1</summary><div><p>Satırlar 7. hafta planındaki katmanlar: language, framework, database, hosting, CI, testing tools. Projende ayrı bir frontend varsa onu da ekle. Her satırda: seçim, iki alternatif, neden.</p></div></details>
     <details class="hint"><summary>İpucu 2</summary><div><p>"Neden" sütunu bir requirement numarasına, bir kısıta (ekip, süre, bütçe, deploy hedefi) ya da matristeki bir sayıya dayanmalı. Licence'ı ayrı bir sütun yap; Bölüm 9'da kontrol edeceksin.</p></div></details>
     <details class="reveal"><summary>Çözümü göster</summary><div>
       <p>Oda rezervasyonu, 3 kişi, bir dönem, bütçe sıfır:</p>
@@ -547,9 +546,8 @@ Room N-N Equipment : içerir</textarea>
       </table></div>
       <p>Bu tablo Meeting 3'e götürülür, danışmanla konuşulur ve kararlar formun "Decisions and action items" alanına yazılır (Bölüm 10). Ara raporda üç sütunlu proposal tablosunun (Layer / component · Technology or tool · Reason for the choice) dolu hâli olur; alternatifler "Reason" sütununda ya da ayrı bir tabloda gösterilir.</p>
     </div></details>
-    <p class="src"><a href="https://github.com/AkdenizOS/CSE-491-Senior-Design-Project-I/blob/main/weeks/07-technology-selection.md" target="_blank" rel="noopener">Orijinal plan: weeks/07-technology-selection.md</a></p>
   </div>
-  <!-- Kaynak: weeks/07 Deliverables. Licence adları: Python (PSF License), Django ve Flask (BSD-3-Clause), Spring Boot (Apache-2.0), React ve Vue (MIT), PostgreSQL (PostgreSQL License), SQLite (public domain), MongoDB Community (SSPL), Playwright (Apache-2.0). Örnek proje uydurma. -->
+  <!-- Kaynak: 7. hafta planı Deliverables. Licence adları: Python (PSF License), Django ve Flask (BSD-3-Clause), Spring Boot (Apache-2.0), React ve Vue (MIT), PostgreSQL (PostgreSQL License), SQLite (public domain), MongoDB Community (SSPL), Playwright (Apache-2.0). Örnek proje uydurma. -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -560,7 +558,7 @@ Room N-N Equipment : içerir</textarea>
   </div>
   <div class="quiz" id="q-tech">
     <p class="quiz__q">Bir ekip "En popüler framework X, o yüzden X'i seçtik" yazmış. Criterion 3'e göre bu gerekçenin sorunu ne?</p>
-    <button class="quiz__opt">Sorun yok; popülerlik community ölçütünü zaten karşılar<span class="why">Popülerlik altı ölçütten sadece birine (community) dokunur ve hiçbir requirement'a bağlanmaz. weeks/07: "not against fashion".</span></button>
+    <button class="quiz__opt">Sorun yok; popülerlik community ölçütünü zaten karşılar<span class="why">Popülerlik altı ölçütten sadece birine (community) dokunur ve hiçbir requirement'a bağlanmaz. 7. hafta planı: "not against fashion".</span></button>
     <button class="quiz__opt" data-correct>Requirement ve alternatif yok: X'in projenin hangi ihtiyacını karşıladığı ve hangi seçeneklere göre neden daha iyi olduğu yazılmamış<span class="why">Doğru. Criterion 3 seçimin "justification"ını değerlendirir; gerekçe requirement'a ve karşılaştırılan alternatiflere dayanmalı.</span></button>
     <button class="quiz__opt">Sadece versiyon numarası eksik<span class="why">Versiyon development environment için gerekli, ama gerekçe sorununu çözmez. Eksik olan "neden".</span></button>
   </div>
@@ -569,7 +567,7 @@ Room N-N Equipment : içerir</textarea>
 <!-- 9 -->
 <section class="lsec" id="licence" data-min="5">
   <h2>Licence: dayanmadan önce kontrol et</h2>
-  <p>weeks/07: <em>"Licences matter — check them before you depend on something."</em> Syllabus §6 (Academic integrity) bunu kurala bağlar: <em>"External code, libraries, datasets, figures and text must be cited and licence-compatible."</em> Yani sadece kod değil; veri setleri, rapordaki figürler ve metinler de.</p>
+  <p>7. hafta planı: <em>"Licences matter — check them before you depend on something."</em> Syllabus §6 (Academic integrity) bunu kurala bağlar: <em>"External code, libraries, datasets, figures and text must be cited and licence-compatible."</em> Yani sadece kod değil; veri setleri, rapordaki figürler ve metinler de.</p>
   <div class="box box--rule">
     <span class="box__label">Kural · sık görülen licence'lar</span>
     <div class="table-wrap"><table>
@@ -605,11 +603,11 @@ Room N-N Equipment : içerir</textarea>
         <li><strong>Licence'sız parser:</strong> kopyalanmaz. Yazara licence eklemesini sor ya da aynı işi kendin yaz; fikirden esinlendiysen kaynağı belirt.</li>
         <li><strong>Makaleden figür:</strong> rapora olduğu gibi konmaz; ya izin alınır ya da figür yeniden çizilip "Adapted from [n]" diye kaynak gösterilir. Referans listede yer alır.</li>
       </ol>
-      <p>Bu kontroller karar tablosunun licence sütununda ve README'nin "Third-party" kısmında görünür. weeks/09 repo'ya bir <code>LICENSE</code> dosyası koymayı da listeler.</p>
+      <p>Bu kontroller karar tablosunun licence sütununda ve README'nin "Third-party" kısmında görünür. 9. hafta planı repo'ya bir <code>LICENSE</code> dosyası koymayı da listeler.</p>
     </div></details>
   </div>
   <p class="src">Not: Bu bölüm hukuki danışmanlık değildir. Emin olmadığın bir licence için danışmana ya da course assistant'a sor.</p>
-  <!-- Kaynak: syllabus §6 Academic integrity · weeks/07 · weeks/09 ("licence"). Licence özetleri genel bilgi; SciPy BSD-3-Clause, Chart.js MIT. Görev uydurma. -->
+  <!-- Kaynak: syllabus §6 Academic integrity · 7. hafta planı · 9. hafta planı ("licence"). Licence özetleri genel bilgi; SciPy BSD-3-Clause, Chart.js MIT. Görev uydurma. -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -629,14 +627,14 @@ Room N-N Equipment : içerir</textarea>
 <!-- 10 -->
 <section class="lsec" id="environment" data-min="5">
   <h2>Development environment ve Meeting 3</h2>
-  <p>weeks/07: <em>"Set up the development environment for every team member now, not later."</em> Week 7 milestone'u da "technology stack and development environment agreed with the supervisor" der. "Herkesin makinesinde çalışıyor" cümlesini Week 7'de kurabilirsen, Week 9'daki running skeleton ve CI bir haftalık iş olmaktan çıkar.</p>
+  <p>7. hafta planı: <em>"Set up the development environment for every team member now, not later."</em> Week 7 milestone'u da "technology stack and development environment agreed with the supervisor" der. "Herkesin makinesinde çalışıyor" cümlesini Week 7'de kurabilirsen, Week 9'daki running skeleton ve CI bir haftalık iş olmaktan çıkar.</p>
   <div class="box box--rule">
     <span class="box__label">Kural · ortam kontrol listesi</span>
     <ol>
       <li><strong>Sürümler sabit:</strong> dil runtime'ı (<code>.python-version</code>, <code>.nvmrc</code> gibi bir dosya), database sürümü.</li>
       <li><strong>Bağımlılıklar kilitli:</strong> bir lock file (<code>requirements.txt</code> sabit sürümlerle, <code>package-lock.json</code>, <code>poetry.lock</code>).</li>
       <li><strong>Aynı servisler:</strong> database ve diğer servisler her makinede aynı şekilde ayağa kalkıyor (örneğin bir <code>docker-compose.yml</code>).</li>
-      <li><strong>Gizli bilgiler repo'da değil:</strong> <code>.env.example</code> repo'da, gerçek <code>.env</code> değil (weeks/14: "no secrets").</li>
+      <li><strong>Gizli bilgiler repo'da değil:</strong> <code>.env.example</code> repo'da, gerçek <code>.env</code> değil (14. hafta planı: "no secrets").</li>
       <li><strong>Tek komutla çalıştır, tek komutla test et</strong> ve bunu README'ye yaz.</li>
       <li><strong>Herkes denedi:</strong> her üye kendi makinesinde bu komutları çalıştırdı; sorunlar ve çözümleri yazıldı.</li>
     </ol>
@@ -690,7 +688,7 @@ Room N-N Equipment : içerir</textarea>
       <p>Bu milestone'un kendi başına bir puanı yok. Ama ara rapordaki "technology selection" (%20'lik bileşenin parçası), Meeting 3 formu (%4) ve criterion 3 doğrudan buna dayanır.</p>
     </div></details>
   </div>
-  <!-- Kaynak: syllabus §5 Week 7 satırı, §4 (meeting record 4% each, midterm 20%) · weeks/07 · weeks/09 (running skeleton, CI) · weeks/14 ("no secrets"). -->
+  <!-- Kaynak: syllabus §5 Week 7 satırı, §4 (meeting record 4% each, midterm 20%) · 7. hafta planı · 9. hafta planı (running skeleton, CI) · 14. hafta planı ("no secrets"). -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -720,7 +718,7 @@ Room N-N Equipment : içerir</textarea>
   <div class="box box--exam" data-exam="syl-w8-design-part"><span class="box__label">Syllabus §4–§5 Midterm report · proje sorusu</span>
     <p>"Midterm report and presentation — problem, requirements, architectural design, technology selection and work plan" (§4 tablosu; sorunun bu derse düşen kısmı: architectural design ve technology selection)</p>
     <details class="hint"><summary>İpucu 1</summary><div><p>Criterion 3'teki üç nesneyi ve UI approach'u (Week 6) ayrı alt başlıklar yap. Her birinin altında bir figür ya da tablo ve bir gerekçe paragrafı olsun.</p></div></details>
-    <details class="hint"><summary>İpucu 2</summary><div><p>Proposal'dan bu yana değişenleri ayrı bir küçük tabloda göster. Requirement'ların hangi component'e düştüğünü (traceability) bir tabloyla bağla. Sunumda bu kısma bir iki slayt yeter: weeks/08 "lead with the problem and the demo plan, not the tooling" diye uyarır.</p></div></details>
+    <details class="hint"><summary>İpucu 2</summary><div><p>Proposal'dan bu yana değişenleri ayrı bir küçük tabloda göster. Requirement'ların hangi component'e düştüğünü (traceability) bir tabloyla bağla. Sunumda bu kısma bir iki slayt yeter: 8. hafta planı "lead with the problem and the demo plan, not the tooling" diye uyarır.</p></div></details>
     <details class="reveal"><summary>Çözümü göster</summary><div>
       <p><strong>Rapordaki "System design and technology selection" kısmı, oda rezervasyonu örneğiyle:</strong></p>
       <ol>
@@ -752,7 +750,7 @@ Room N-N Equipment : içerir</textarea>
     </div></details>
   </div>
   <p class="src">Not: Repoda criterion 3 için ayrıca bir puanlama tablosu (rubric) yok. Yukarıdaki değerlendirme, criterion'un kendi cümlesinden çıkarıldı.</p>
-  <!-- Kaynak: syllabus §3 (reference document), §4 (midterm satırı, criteria 3. madde), §5 Week 8 · proposal şablonu §6 (kendi cümlelerimle, sütun adları aynen) · README Grading ("Its assignment and details are announced on Teams separately") · weeks/08 ("lead with the problem and the demo plan, not the tooling"). -->
+  <!-- Kaynak: syllabus §3 (reference document), §4 (midterm satırı, criteria 3. madde), §5 Week 8 · proposal şablonu §6 (kendi cümlelerimle, sütun adları aynen) · README Grading ("Its assignment and details are announced on Teams separately") · 8. hafta planı ("lead with the problem and the demo plan, not the tooling"). -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -795,7 +793,7 @@ Room N-N Equipment : içerir</textarea>
     <p class="quiz__q">3 kişilik ekip, bir dönem, hiçbir NFR bağımsız ölçekleme istemiyor, ama ekip "ileride lazım olur" diye microservices seçmek istiyor. Gerekçe cümlesinde ne yazmalı?</p>
     <button class="quiz__opt">"Microservices modern ve ölçeklenebilir olduğu için seçildi."<span class="why">Requirement yok, alternatif yok; "modern" bir neden değil. Criterion 3'ün justification şartını karşılamaz.</span></button>
     <button class="quiz__opt" data-correct>Layered monolith seçildiğini, nedeninin ekip ve süre kısıtı ile ortak veri olduğunu, microservices'in işletme yükü yüzünden elendiğini; ölçekleme gerekirse Project II'de modüllerin ayrılabileceğini<span class="why">Doğru. Dört parça (style, kısıt, alternatif, eleme nedeni) var; gelecek ihtiyacı da bir sonraki dönemin planına bağlanmış.</span></button>
-    <button class="quiz__opt">Hiçbir şey; style seçimi raporda gerekçe istemez<span class="why">weeks/06: "pick one and justify it". Criterion 3 de justification'ı açıkça değerlendirir.</span></button>
+    <button class="quiz__opt">Hiçbir şey; style seçimi raporda gerekçe istemez<span class="why">6. hafta planı: "pick one and justify it". Criterion 3 de justification'ı açıkça değerlendirir.</span></button>
   </div>
   <!-- Sıradaki konu: Ara rapor ve sunum (midterm-report). Son kontrol 2. soru python ile kontrol edildi (16, 14; cost ağırlığı 2'de A 17, B 19). -->
 </section>

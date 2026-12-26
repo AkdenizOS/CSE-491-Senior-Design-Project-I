@@ -53,8 +53,8 @@
           <div class="lesson-head__meta"><span class="chip">Week 5</span><span class="chip chip--exam">Proposal §5</span><span class="chip">Kriter 2</span><span class="src">~50 dk · 10 bölüm</span></div>
           <h1>Requirements analysis: FR, NFR, MoSCoW ve traceability</h1>
           <p class="lead">Bir requirement, sistemin ne yapacağını ya da ne kadar iyi yapacağını söyleyen ve test edilebilen tek bir cümledir. Bu derste functional ve non-functional requirement'ı ayırmayı, "The system shall …" kalıbıyla yazmayı, NFR'ı ölçülebilir yapmayı, MoSCoW ile önceliklendirmeyi, use case ve user story'den requirement çıkarmayı ve her requirement'ı bir component'e, bir test'e ve bir success criterion'a bağlamayı göreceksin.</p>
-          <p class="src">Not: Bu dersin slaytları ya da ders notları repoda yok. Konu syllabus (Fall 2026-2027), resmi ders bilgi formu, proposal şablonunun yapısı ve repodaki weeks/05 planı üzerinden anlatıldı. Bütün örnekler uydurma projelerdir.</p>
-          <!-- Kaynak: resources/2026-2027-fall/CSE491_Senior_Design_Project_I_Syllabus_Fall_2026-2027.pdf §2 (Meeting 2), §3 (Preliminary requirements), §4 (evaluation criteria), §5 (Week 5, Week 8) · resources/CSE491-syllabus.pdf (Week 5, Ö01, Ö02) · weeks/05-requirements-analysis.md · weeks/03, 07, 08, 13, 14 · course-info.md sözlüğü · proposal şablonunun §3, §5, §6 yapısı (yalnızca başlık ve alan adları) · resources/2026-2027-fall/CSE491_Supervisor_Meeting_Form.docx alan adları. -->
+          <p class="src">Not: Bu dersin slaytları ya da ders notları repoda yok. Konu syllabus (Fall 2026-2027), resmi ders bilgi formu, proposal şablonunun yapısı ve 5. hafta planı planı üzerinden anlatıldı. Bütün örnekler uydurma projelerdir.</p>
+          <!-- Kaynak: resources/2026-2027-fall/CSE491_Senior_Design_Project_I_Syllabus_Fall_2026-2027.pdf §2 (Meeting 2), §3 (Preliminary requirements), §4 (evaluation criteria), §5 (Week 5, Week 8) · resources/CSE491-syllabus.pdf (Week 5, Ö01, Ö02) · 5. hafta planı · 3, 7, 8, 13, 14. hafta planları · course-info.md sözlüğü · proposal şablonunun §3, §5, §6 yapısı (yalnızca başlık ve alan adları) · resources/2026-2027-fall/CSE491_Supervisor_Meeting_Form.docx alan adları. -->
         </header>
 
 <article class="lesson">
@@ -73,7 +73,7 @@
     <tr><td>Syllabus §2, Meeting 2 (Week 4–5)</td><td>"Review of similar systems and literature; functional and non-functional requirements; project proposal draft"</td></tr>
     <tr><td>Syllabus §4 ve §5, Week 8</td><td>"Midterm report and presentation: problem, requirements, architectural design, technology selection and work plan"</td></tr>
     <tr><td>Resmi ders bilgi formu</td><td>Week 5: "Gereksinim analizi: işlevsel ve işlevsel olmayan gereksinimlerin belirlenmesi". Öğrenme çıktısı Ö02: "Gerçekçi bir mühendislik problemini analiz ederek amaç, kapsam, gereksinim, kısıt, risk ve başarı ölçütlerini içeren uygulanabilir bir proje planı oluşturur."</td></tr>
-    <tr><td>Repo planı (weeks/07, 13, 14)</td><td>Teknoloji requirement'lara göre seçilir ("Choose against the requirements, not against fashion."). Week 13'te önce functional testing, sonra NFR'lara karşı performance. Final report'ta requirements bölümü var.</td></tr>
+    <tr><td>Haftalık plan (7, 13, 14. hafta planları)</td><td>Teknoloji requirement'lara göre seçilir ("Choose against the requirements, not against fashion."). Week 13'te önce functional testing, sonra NFR'lara karşı performance. Final report'ta requirements bölümü var.</td></tr>
   </table></div>
   <p>Sözlük (course-info.md): gereksinim analizi = <em>requirements analysis</em>, işlevsel gereksinim = <em>functional requirement</em> (FR), işlevsel olmayan gereksinim = <em>non-functional requirement</em> (NFR), kullanım senaryosu = <em>use case</em>, başarı ölçütü = <em>success criterion</em>, bileşen = <em>component</em>.</p>
   <h3>Dönem çizelgesi</h3>
@@ -116,7 +116,7 @@
   <h2>Functional ve non-functional requirement</h2>
   <div class="box box--intuition">
     <span class="box__label">Sezgi · fiil ve zarf</span>
-    <p>Functional requirement bir <strong>fiildir</strong>: sistem ne yapar? Non-functional requirement bir <strong>zarftır</strong>: sistem bunu ne kadar iyi, ne kadar hızlı, ne kadar güvenli yapar? weeks/05 bunu şöyle yazar: "Functional requirements: what the system does. 'The system shall let a user upload a CSV file.'" ve "Non-functional requirements: how well. Performance, security, usability, reliability, scalability, maintainability."</p>
+    <p>Functional requirement bir <strong>fiildir</strong>: sistem ne yapar? Non-functional requirement bir <strong>zarftır</strong>: sistem bunu ne kadar iyi, ne kadar hızlı, ne kadar güvenli yapar? 5. hafta planı bunu şöyle yazar: "Functional requirements: what the system does. 'The system shall let a user upload a CSV file.'" ve "Non-functional requirements: how well. Performance, security, usability, reliability, scalability, maintainability."</p>
   </div>
   <p>Ders boyunca bir örnek proje kullanacağız: <strong>kampüs oda rezervasyonu</strong> (room-booking) web uygulaması. Öğrenciler çalışma odalarını saatlik ayırır; bir room manager odaları bakım için kapatabilir.</p>
   <div class="box box--example">
@@ -130,7 +130,7 @@
     </table></div>
   </div>
   <div class="box box--rule">
-    <span class="box__label">Kural · weeks/05'teki altı NFR kategorisi</span>
+    <span class="box__label">Kural · 5. hafta planındaki altı NFR kategorisi</span>
     <div class="table-wrap"><table>
       <tr><th>Kategori</th><th>Sorduğu soru</th><th>Room-booking örneği</th></tr>
       <tr><td>Performance</td><td>Ne kadar hızlı, hangi yük altında?</td><td>free-slot list within 500 ms (p95), 50 concurrent users</td></tr>
@@ -164,7 +164,7 @@
     <button class="quiz__opt" data-correct>NFR, reliability<span class="why">Doğru. Kesinti (restart) sonrasında veri kaybı olmaması reliability'dir.</span></button>
     <button class="quiz__opt">NFR, scalability<span class="why">Scalability yük ya da veri büyüdüğünde ne olduğunu sorar; burada büyüme yok.</span></button>
   </div>
-  <!-- Kaynak: weeks/05 Key concepts (FR, NFR ve altı kategori) · course-info.md sözlüğü. Room-booking projesi uydurma. -->
+  <!-- Kaynak: 5. hafta planı Key concepts (FR, NFR ve altı kategori) · course-info.md sözlüğü. Room-booking projesi uydurma. -->
 </section>
 
 <!-- 3 -->
@@ -230,7 +230,7 @@
   <h2>İyi bir requirement'ın altı özelliği</h2>
   <div class="box box--intuition">
     <span class="box__label">Sezgi · test'i kafanda yaz</span>
-    <p>weeks/05'in kuralı: "Every requirement must be verifiable — if you cannot write a test for it, rewrite it." Her cümle için kendine üç şey sor: girdi ne, beklenen çıktı ne, geçti mi kaldı mı nasıl anlaşılır? Üçüne de cevap veremiyorsan cümle henüz requirement değil.</p>
+    <p>5. hafta planının kuralı: "Every requirement must be verifiable — if you cannot write a test for it, rewrite it." Her cümle için kendine üç şey sor: girdi ne, beklenen çıktı ne, geçti mi kaldı mı nasıl anlaşılır? Üçüne de cevap veremiyorsan cümle henüz requirement değil.</p>
   </div>
   <div class="box box--rule">
     <span class="box__label">Kural · altı özellik</span>
@@ -302,7 +302,7 @@
     <button class="quiz__opt" data-correct>Requirement: "The system shall store every accepted reading with its timestamp."; PostgreSQL §6'daki technology tablosuna, gerekçesiyle.<span class="why">Doğru. Requirement ihtiyacı söyler, technology seçimi kendi tablosunda "Reason for the choice" ile yazılır.</span></button>
     <button class="quiz__opt">Olduğu gibi kalsın, danışman PostgreSQL'i biliyor<span class="why">Danışmanın bilmesi cümleyi requirement yapmaz. Seçim değişirse requirement da değişmek zorunda kalır; bu, requirement ile design'ın karıştığını gösterir.</span></button>
   </div>
-  <!-- Kaynak: weeks/05 (verifiable kuralı) · ders planındaki kötü örnek listesi (genel örnekler). Denetleyici özgün. -->
+  <!-- Kaynak: 5. hafta planı (verifiable kuralı) · ders planındaki kötü örnek listesi (genel örnekler). Denetleyici özgün. -->
 </section>
 
 <!-- 5 -->
@@ -310,7 +310,7 @@
   <h2>NFR'ı ölçülebilir yapmak: How it will be checked</h2>
   <div class="box box--intuition">
     <span class="box__label">Sezgi · dört parça</span>
-    <p>Ölçülebilir bir NFR dört parçadan oluşur: <strong>quality</strong> → <strong>metric</strong> → <strong>threshold</strong> → <strong>condition</strong>. "Hızlı olsun" şuna dönüşür: performance → free-slot list response time → 95% of requests within 500 ms → 50 concurrent users. weeks/03 success criteria için aynı biçimde örnekler verir: 'response under 200 ms', '85% classification accuracy', 'a user completes the task in under 3 minutes'.</p>
+    <p>Ölçülebilir bir NFR dört parçadan oluşur: <strong>quality</strong> → <strong>metric</strong> → <strong>threshold</strong> → <strong>condition</strong>. "Hızlı olsun" şuna dönüşür: performance → free-slot list response time → 95% of requests within 500 ms → 50 concurrent users. 3. hafta planı success criteria için aynı biçimde örnekler verir: 'response under 200 ms', '85% classification accuracy', 'a user completes the task in under 3 minutes'.</p>
   </div>
   <div class="box box--rule">
     <span class="box__label">Kural · How it will be checked sütunu</span>
@@ -376,7 +376,7 @@
     <button class="quiz__opt">Load test with 1 user; passes if the mean ≤ 500 ms.<span class="why">Hem koşul (1 kullanıcı, 50 değil) hem istatistik (mean, p95 değil) requirement'tan farklı. Bu check başka bir requirement'ı ölçer.</span></button>
     <button class="quiz__opt">Code review of the endpoint.<span class="why">Inspection kodun nasıl yazıldığını gösterir ama süre ölçmez. Performance için Test gerekir.</span></button>
   </div>
-  <!-- Kaynak: weeks/03 (ölçülebilir örnekler) · weeks/13 (NFR'lara karşı performance) · syllabus §3 · proposal şablonu §5 NFR tablosu başlıkları. p95 hesabı ve dashboard projesi özgün; sayılar python ile doğrulandı. -->
+  <!-- Kaynak: 3. hafta planı (ölçülebilir örnekler) · 13. hafta planı (NFR'lara karşı performance) · syllabus §3 · proposal şablonu §5 NFR tablosu başlıkları. p95 hesabı ve dashboard projesi özgün; sayılar python ile doğrulandı. -->
 </section>
 
 <!-- 6 -->
@@ -384,7 +384,7 @@
   <h2>MoSCoW ile önceliklendirme</h2>
   <div class="box box--intuition">
     <span class="box__label">Sezgi · zaman daralınca ilk ne gider?</span>
-    <p>15 hafta ve birkaç kişi var. Yazdığın her şey sığmayacak. Priority, "zaman daralınca ilk neyi bırakırız?" sorusunun baştan verilmiş cevabıdır. weeks/05: "Prioritize: MoSCoW (must, should, could, won't)."</p>
+    <p>15 hafta ve birkaç kişi var. Yazdığın her şey sığmayacak. Priority, "zaman daralınca ilk neyi bırakırız?" sorusunun baştan verilmiş cevabıdır. 5. hafta planı: "Prioritize: MoSCoW (must, should, could, won't)."</p>
   </div>
   <div class="box box--rule">
     <span class="box__label">Kural · MoSCoW</span>
@@ -395,7 +395,7 @@
       <tr><td><strong>C</strong>ould have</td><td>Vakit kalırsa. Zaman daralınca ilk bırakılan.</td><td>FR tablosu, Priority = could</td></tr>
       <tr><td><strong>W</strong>on't have (this time)</td><td>Bu dönem yapılmayacağı danışmanla açıkça anlaşılan.</td><td>FR tablosunda değil: proposal §3'teki <em>Out of scope</em> alanı</td></tr>
     </table></div>
-    <p>Şablonun Priority sütunu yalnızca <strong>must / should / could</strong> sunar. Won't maddeleri §3'teki "Out of scope" listesine gider; weeks/03 bunun nedenini söyler: "The out-list prevents the project from expanding." NFR tablosunda Priority sütunu yoktur.</p>
+    <p>Şablonun Priority sütunu yalnızca <strong>must / should / could</strong> sunar. Won't maddeleri §3'teki "Out of scope" listesine gider; 3. hafta planı bunun nedenini söyler: "The out-list prevents the project from expanding." NFR tablosunda Priority sütunu yoktur.</p>
     <p>MoSCoW'u yaygınlaştıran DSDM yaklaşımı, Must'ların toplam emeğin yaklaşık %60'ını geçmemesini önerir. Geri kalanı, işler ters gittiğinde bırakılabilecek esnekliktir.</p>
   </div>
   <h3>FR / NFR ve MoSCoW sınıflandırıcı</h3>
@@ -457,13 +457,13 @@
     <button class="quiz__opt">could<span class="why">Could ilk bırakılan iştir. Bunu bırakırsan iki öğrenci aynı odayı aynı saatte alabilir; S2 doğrudan kalır.</span></button>
     <button class="quiz__opt">won't<span class="why">Won't bu dönem yapılmayacak demektir. Çakışma kontrolü bu projenin çekirdeği.</span></button>
   </div>
-  <!-- Kaynak: weeks/05 (MoSCoW) · weeks/03 (out-list) · proposal şablonu §3 (Out of scope alanı) ve §5 (Priority sütunu) · syllabus §2 Meeting 2. DSDM %60 önerisi genel bilgi. Sınıflandırıcı ve projeler özgün. -->
+  <!-- Kaynak: 5. hafta planı (MoSCoW) · 3. hafta planı (out-list) · proposal şablonu §3 (Out of scope alanı) ve §5 (Priority sütunu) · syllabus §2 Meeting 2. DSDM %60 önerisi genel bilgi. Sınıflandırıcı ve projeler özgün. -->
 </section>
 
 <!-- 7 -->
 <section class="lsec" id="use-cases" data-min="5">
   <h2>Use case ve user story'den requirement'a</h2>
-  <p class="src">Not: Repo bu iki kavramı yalnızca adıyla anıyor (weeks/05: "Use cases and user stories."). Aşağıdaki kalıplar yazılım mühendisliğinde yaygın kullanılan biçimdir, hocanın verdiği bir şablon değildir.</p>
+  <p class="src">Not: Repo bu iki kavramı yalnızca adıyla anıyor (5. hafta planı: "Use cases and user stories."). Aşağıdaki kalıplar yazılım mühendisliğinde yaygın kullanılan biçimdir, hocanın verdiği bir şablon değildir.</p>
   <div class="box box--intuition">
     <span class="box__label">Sezgi</span>
     <p>Requirement'lar boşlukta yazılmaz. Proposal §2'deki hedef kullanıcı bir işi yapmaya çalışır. <strong>Use case</strong> o işin adım adım hikâyesidir; <strong>user story</strong> ise tek cümlelik bir ihtiyaçtır. İkisi de requirement'ın kaynağıdır, requirement'ın kendisi değildir.</p>
@@ -529,7 +529,7 @@ Postcondition: One confirmed booking exists for the student.</code></pre>
     <button class="quiz__opt">As a student, I want my slot to be safe so that nobody takes it.<span class="why">Bu bir user story. Requirement'ın kaynağı olabilir ama kendisi test edilebilir bir cümle değil.</span></button>
     <button class="quiz__opt">Hiçbiri; alternative flow'lar requirement üretmez<span class="why">Tersine, alternative flow'lar en sık unutulan requirement'ların kaynağıdır: hata durumunda sistemin davranışı.</span></button>
   </div>
-  <!-- Kaynak: weeks/05 ("Use cases and user stories.") · course-info.md (kullanım senaryosu = use case). Kalıplar genel yazılım mühendisliği bilgisi; örnekler özgün. -->
+  <!-- Kaynak: 5. hafta planı ("Use cases and user stories.") · course-info.md (kullanım senaryosu = use case). Kalıplar genel yazılım mühendisliği bilgisi; örnekler özgün. -->
 </section>
 
 <!-- 8 -->
@@ -537,7 +537,7 @@ Postcondition: One confirmed booking exists for the student.</code></pre>
   <h2>Traceability: requirement → component → test</h2>
   <div class="box box--intuition">
     <span class="box__label">Sezgi · kırılmayan zincir</span>
-    <p>Zincir şöyle: problem ve hedef kullanıcı (proposal §2) → success criteria (§3) → requirements (§5) → component (§6, Week 6) → test (Week 13) → sonuç (final report). weeks/05: "Requirements traceability: each one maps to a component and a test." weeks/13 de zincirin sonunu bağlar: "Test against the measurable success criteria you wrote in week 3. That is what closes the loop."</p>
+    <p>Zincir şöyle: problem ve hedef kullanıcı (proposal §2) → success criteria (§3) → requirements (§5) → component (§6, Week 6) → test (Week 13) → sonuç (final report). 5. hafta planı: "Requirements traceability: each one maps to a component and a test." 13. hafta planı de zincirin sonunu bağlar: "Test against the measurable success criteria you wrote in week 3. That is what closes the loop."</p>
   </div>
   <div class="box box--rule">
     <span class="box__label">Kural · traceability matrix</span>
@@ -608,7 +608,7 @@ NFR-1 The system shall be secure.   | How it will be checked: Will be tested.</c
     <button class="quiz__opt" data-correct>Requirement'tan bir test yazarım (girdi, beklenen çıktı, eşik), çalıştırırım ve sonucu matrix'e işlerim.<span class="why">Doğru. Test requirement cümlesinden türer; sonuç matrix'e ve final report'a gider.</span></button>
     <button class="quiz__opt">Requirement'ı Could'a indiririm.<span class="why">Öncelik test olmadığı için değişmez. Must, success criteria ya da ana akış için gerekli olduğu için Must'tır.</span></button>
   </div>
-  <!-- Kaynak: weeks/05 (traceability) · weeks/13 ("closes the loop") · syllabus §4 criterion 2. Matrix kurucu ve dashboard taslağı özgün. -->
+  <!-- Kaynak: 5. hafta planı (traceability) · 13. hafta planı ("closes the loop") · syllabus §4 criterion 2. Matrix kurucu ve dashboard taslağı özgün. -->
 </section>
 
 <!-- 9 -->
@@ -663,14 +663,14 @@ NFR-1 The system shall be secure.   | How it will be checked: Will be tested.</c
         <li><strong>Değişiklik listesi:</strong> "FR-8 dropped (Meeting 2: out of scope this term). FR-5 changed: 1-hour cancellation limit (Meeting 2)."</li>
         <li><strong>Traceability:</strong> artık Component sütunu dolu (Booking API, Calendar UI, Auth service). Test sütunu henüz plan: test adı ve hangi haftada çalışacağı.</li>
         <li><strong>Success criteria bağı:</strong> S1 ve S2'nin her birine en az bir Must requirement bağlı; orphan yok.</li>
-        <li><strong>Technology bağı:</strong> technology seçimi bölümünde her önemli seçimin hangi requirement'ı karşıladığı (weeks/07: "Choose against the requirements").</li>
+        <li><strong>Technology bağı:</strong> technology seçimi bölümünde her önemli seçimin hangi requirement'ı karşıladığı (7. hafta planı: "Choose against the requirements").</li>
       </ol>
     </div></details>
   </div>
   <div class="box box--exam" data-exam="weeks05-10fr-5nfr">
-    <span class="box__label">weeks/05 deliverable · ödev sorusu</span>
+    <span class="box__label">5. hafta planı deliverable · ödev sorusu</span>
     <p>"Write 10 functional and 5 non-functional requirements, each testable"</p>
-    <p class="src">Not: Bu görev repo yazarının haftalık planındadır (weeks/05), hocanın koyduğu bir şart değildir. Syllabus yalnızca "main functional and non-functional requirements identified so far" der; sayı vermez.</p>
+    <p class="src">Not: Bu görev repo yazarının haftalık planındadır (5. hafta planı), hocanın koyduğu bir şart değildir. Syllabus yalnızca "main functional and non-functional requirements identified so far" der; sayı vermez.</p>
     <p><strong>Görev:</strong> Lab ortam izleme dashboard'u için 10 FR (priority ile) ve 5 NFR (How it will be checked ile) yaz. S1–S3, FR tablosu kutusundakilerle aynı.</p>
     <details class="hint"><summary>İpucu 1</summary><div><p>Önce iki actor'ı (technician, viewer) ve her birinin use case'lerini çıkar: okumaları izlemek, grafik açmak, eşik ayarlamak, sensör eklemek.</p></div></details>
     <details class="hint"><summary>İpucu 2</summary><div><p>NFR'ları farklı kategorilerden seç ve her birini bir success criterion'a ya da bir riske bağla. Her NFR'ın check'inde yöntem, ortam ve eşik olsun.</p></div></details>
@@ -698,7 +698,6 @@ NFR-1 The system shall be secure.   | How it will be checked: Will be tested.</c
       </table></div>
       <p><strong>Kontrol:</strong> 10 FR'ın 6'sı must, 3'ü should, 1'i could. Her success criterion'a en az bir requirement bağlı: S1 ← FR-1, FR-3, FR-4, NFR-1; S2 ← FR-6, FR-7, NFR-2; S3 ← FR-5, NFR-3. Out of scope: SMS alerts, mobile app, temperature prediction. Bu 15 satırın hepsi yukarıdaki denetleyiciden hatasız geçer.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-491-Senior-Design-Project-I/blob/main/weeks/05-requirements-analysis.md" target="_blank" rel="noopener">Orijinal görev: weeks/05-requirements-analysis.md</a></p>
   </div>
   <div class="quiz" id="q-baseline">
     <p class="quiz__q">Meeting 3'te FR-7 bu dönem için bırakıldı. En doğru kayıt hangisi?</p>
@@ -707,7 +706,7 @@ NFR-1 The system shall be secure.   | How it will be checked: Will be tested.</c
     <button class="quiz__opt">Listede bırak; prototype'ta yapmamak yeterli.<span class="why">Listede duran Must bir requirement yapılacak gibi okunur. Final'de "neden yok?" sorusuna belgesiz kalırsın.</span></button>
     <button class="quiz__opt">FR-7'nin numarasını yeni bir requirement'a ver.<span class="why">Eski kayıtlarda FR-7 başka bir şeydi. Yeni requirement yeni ID alır.</span></button>
   </div>
-  <!-- Kaynak: proposal şablonu §5 (baseline ve değişecek liste, kendi cümlelerimizle) · Supervisor Meeting Form alan adı · syllabus §2 (Meeting 2), §5 (Week 8) · README (Meeting 2 Teams tarihi 16 Ekim; midterm "announced on Teams separately") · weeks/05 deliverable · weeks/07. -->
+  <!-- Kaynak: proposal şablonu §5 (baseline ve değişecek liste, kendi cümlelerimizle) · Supervisor Meeting Form alan adı · syllabus §2 (Meeting 2), §5 (Week 8) · README (Meeting 2 Teams tarihi 16 Ekim; midterm "announced on Teams separately") · 5. hafta planı deliverable · 7. hafta planı. -->
 </section>
 
 <!-- 10 -->
@@ -740,7 +739,7 @@ NFR-1 The system shall be secure.   | How it will be checked: Will be tested.</c
     <button class="quiz__opt">An accepted reading shall appear on the main screen within 10 s in 95% of cases.<span class="why">Süre eşiği: performance.</span></button>
   </div>
   <div class="quiz" id="q-final-5">
-    <p class="quiz__q">weeks/05'teki "10 functional and 5 non-functional requirements" sayısı nereden geliyor?</p>
+    <p class="quiz__q">5. hafta planındaki "10 functional and 5 non-functional requirements" sayısı nereden geliyor?</p>
     <button class="quiz__opt">Syllabus'tan; proposal'da tam bu sayı olmalı.<span class="why">Syllabus bir sayı vermez: "Main functional and non-functional requirements identified so far."</span></button>
     <button class="quiz__opt" data-correct>Repo yazarının haftalık planından; hocanın şartı değil.<span class="why">Doğru. İyi bir hedef, ama sayıyı tutturmak için sulandırılmış requirement yazma.</span></button>
     <button class="quiz__opt">Proposal şablonundan; şablonda 10 FR ve 5 NFR satırı var.<span class="why">Şablonda 4 FR ve 3 NFR satırı hazır gelir ve bir üst sınır yoktur.</span></button>
@@ -982,10 +981,10 @@ const RQ = (function () {
     { w: [3, 3], t: "Success criteria yazılır (proposal §3). Requirement'lar sonra bunlara bağlanacak.", src: "Syllabus §5, Week 3" },
     { w: [4, 5], t: "Supervisor Meeting 2: \"functional and non-functional requirements; project proposal draft\".", src: "Syllabus §2", note: "Form Teams'e: 16 Eki (README)" },
     { w: [5, 5], t: "Week 5 konusu requirements analysis. Proposal, §5 Preliminary Requirements ile birlikte teslim edilir (%20).", src: "Syllabus §5", note: "Son gün: 18 Eki 2026 Pazar (README)" },
-    { w: [6, 7], t: "Architecture, component'ler ve technology seçimi. Matrix'te Component sütunu dolar; technology requirement'lara göre seçilir.", src: "Syllabus §5 Week 6–7; weeks/07 (repo planı)" },
+    { w: [6, 7], t: "Architecture, component'ler ve technology seçimi. Matrix'te Component sütunu dolar; technology requirement'lara göre seçilir.", src: "Syllabus §5 Week 6–7; 7. hafta planı" },
     { w: [8, 8], t: "Midterm report and presentation: \"problem, requirements, architectural design, technology selection and work plan\" (%20).", src: "Syllabus §4, §5", note: "Tarih ve biçim Teams'te duyurulur" },
-    { w: [13, 13], t: "Prototype test'i: success criteria'ya ve NFR'lara karşı. Matrix'in Test sütunu sonuçla dolar.", src: "Syllabus §5 Week 13; weeks/13 (repo planı)" },
-    { w: [14, 15], t: "Final report (requirements bölümü, results against the success criteria), sunum ve demo (%40).", src: "Syllabus §4, §5; weeks/14 (repo planı)" }
+    { w: [13, 13], t: "Prototype test'i: success criteria'ya ve NFR'lara karşı. Matrix'in Test sütunu sonuçla dolar.", src: "Syllabus §5 Week 13; 13. hafta planı" },
+    { w: [14, 15], t: "Final report (requirements bölümü, results against the success criteria), sunum ve demo (%40).", src: "Syllabus §4, §5; 14. hafta planı" }
   ];
 
   return { analyze, SORT, grade, trace, toMarkdown, weekStart, weekEnd, weekOf, fmt, MILESTONES };

@@ -16,8 +16,7 @@ Use `<year>-final-answered-<surname>.pdf` when it is somebody's graded answers
 rather than a blank paper — the surname keeps the attribution. Exam papers live
 here regardless of whose they are — they are study material, and this is where
 anyone preparing for an exam looks. Only work you produced yourself (assignments,
-projects, reports) goes under `assignments/<term>-<you>/`, and personal notes go
-in your section of each week file.
+projects, reports, notes) goes under `assignments/<term>-<you>/`.
 
 Once a few years have accumulated, the useful thing is to read them all and write
 down the pattern. See [CSE 435's exam analysis](https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/README.md)

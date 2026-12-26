@@ -43,23 +43,23 @@ the grade as follows; the first three components are entered as the midterm grad
 
 ## The plan
 
-| # | Week | Deliverable | Note |
-|---|------|-------------|------|
-| 1 | Course introduction | Every deadline written down | [weeks/01](weeks/01-course-introduction.md) |
-| 2 | Project ideas | Three candidate problems | [weeks/02](weeks/02-idea-generation.md) |
-| 3 | Scope and success criteria | Aim, scope, users, measurable criteria | [weeks/03](weeks/03-scope-definition.md) |
-| 4 | Literature review | Comparison of five similar systems | [weeks/04](weeks/04-literature-review.md) |
-| 5 | Requirements analysis | 10 functional, 5 non-functional | [weeks/05](weeks/05-requirements-analysis.md) |
-| 6 | System design | Architecture, ER diagram, wireframes | [weeks/06](weeks/06-system-design.md) |
-| 7 | Technology selection | Decision table with reasons | [weeks/07](weeks/07-technology-selection.md) |
-| 8 | **Interim report** | Report + presentation + work plan | [weeks/08](weeks/08-interim-report.md) |
-| 9 | Repository setup | Running skeleton, CI green | [weeks/09](weeks/09-repository-setup.md) |
-| 10 | Core components | Data layer, API, tests | [weeks/10](weeks/10-core-development.md) |
-| 11 | User interface | Main workflows clickable | [weeks/11](weeks/11-ui-development.md) |
-| 12 | Integration | First working version, deployed | [weeks/12](weeks/12-integration.md) |
-| 13 | Testing | Tested against the week-3 criteria | [weeks/13](weeks/13-testing-and-fixes.md) |
-| 14 | **Documentation** | Final report, repo, README, technical docs | [weeks/14](weeks/14-documentation.md) |
-| 15 | **Demo** | Prototype presentation, Project II plan | [weeks/15](weeks/15-final-presentation.md) |
+| # | Week | Deliverable |
+|---|------|-------------|
+| 1 | Course introduction | Every deadline written down |
+| 2 | Project ideas | Three candidate problems |
+| 3 | Scope and success criteria | Aim, scope, users, measurable criteria |
+| 4 | Literature review | Comparison of five similar systems |
+| 5 | Requirements analysis | 10 functional, 5 non-functional |
+| 6 | System design | Architecture, ER diagram, wireframes |
+| 7 | Technology selection | Decision table with reasons |
+| 8 | **Interim report** | Report + presentation + work plan |
+| 9 | Repository setup | Running skeleton, CI green |
+| 10 | Core components | Data layer, API, tests |
+| 11 | User interface | Main workflows clickable |
+| 12 | Integration | First working version, deployed |
+| 13 | Testing | Tested against the week-3 criteria |
+| 14 | **Documentation** | Final report, repo, README, technical docs |
+| 15 | **Demo** | Prototype presentation, Project II plan |
 
 ## How to use this repository
 
@@ -75,8 +75,8 @@ what stops it from growing until it cannot be finished.
 README and the technical documentation are graded deliverables. A clean history
 built over six weeks looks nothing like one assembled the night before.
 
-**4. Tick the deliverables** in each week file as you go, and record advisor
-meetings in your own `## Notes — <Name> (<term>)` section at the bottom.
+**4. Tick the deliverables** in the plan above as you go, and record advisor
+meetings in `assignments/<term>-<you>/`.
 
 **5. Test the README on a clean machine.** Someone must be able to clone and run
 your project from it alone.
@@ -86,7 +86,6 @@ your project from it alone.
 ```
 README.md        This page
 course-info.md   Glossary (Turkish ↔ English)
-weeks/NN-*.md    One file per week: the shared plan on top, everyone's notes below
 exams/           Past papers (none collected yet) and how to add one
 resources/       The official syllabus PDF; 2026-2027-fall/ (that term's course syllabus and the blank supervisor meeting form)
 ```
@@ -96,9 +95,9 @@ documentation and notes.
 
 ## Taking notes
 
-Open the week, scroll to the bottom, write under your own heading:
+Keep your notes in `assignments/<term>-<you>/`, one file per week, and never edit
+someone else's folder.
 
-```markdown
 ## Notes — <Name> (<term>)
 ### Lecture
 ### Worked out by hand
@@ -115,15 +114,13 @@ the next person gets the corrected version.
 
 | What | Who edits it | When |
 |------|-------------|------|
-| Top of `weeks/NN-*.md` (goals, key concepts, deliverables) | **anyone** | Only when the course itself changes — a new topic, a better reading, a correction. Never for personal notes. |
-| `## Notes — <you>` in a week file | **only you** | Every week. This is your notebook. |
 | `course-info.md`, `exams/README.md` | **anyone** | When you learn something durable: a new exam pattern, a better source. |
 | `assignments/<term>-<you>/` | **only you** | Your assignments, reports, submissions. Use a lowercase, hyphenated name — `2026-2027-fall-efe-kurucay`, not `Efe Kuruçay`. Material whose author is not known goes in `assignments/<term>-unattributed/`. |
 | `resources/<term>/` | **anyone in that term** | Slides, syllabus and lab sheets the instructor issued — the same for everyone taking the course that term. |
 | `exams/` | **anyone** | When you get hold of a new paper — blank or answered. Exam papers never go under `assignments/`. |
 
 Two students in different years never touch the same file except to improve the
-shared plan — which is the point. Several students in the same term work side by
+shared pages — which is the point. Several students in the same term work side by
 side without ever touching the same file.
 
 ## Terms
@@ -136,4 +133,4 @@ scope and timeline actually looked like.
 
 | Term | Instructor | Schedule | Midterm | Final | Advisor / team / project | Notes |
 |------|-----------|----------|---------|-------|--------------------------|-------|
-| Fall 2026-2027 | Course assistant: Res. Asst. Berk Ercin | TBD | Week 8: report and presentation | Week 15: report, presentation and demo | Dr. Taha Yiğit Alkan / GiraffeGraph | Efe — in every week file; project documents in [assignments/2026-2027-fall-efe-kurucay/giraffegraph/](assignments/2026-2027-fall-efe-kurucay/giraffegraph/) |
+| Fall 2026-2027 | Course assistant: Res. Asst. Berk Ercin | TBD | Week 8: report and presentation | Week 15: report, presentation and demo | Dr. Taha Yiğit Alkan / GiraffeGraph | [Lab lessons](https://akdenizos.org/lab/cse-491/); project documents in [assignments/2026-2027-fall-efe-kurucay/giraffegraph/](assignments/2026-2027-fall-efe-kurucay/giraffegraph/) |
