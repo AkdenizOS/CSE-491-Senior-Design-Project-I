@@ -1,16 +1,21 @@
 {
+ "$schema": "https://raw.githubusercontent.com/AkdenizOS/.github/main/schemas/course.schema.json",
+ "version": 2,
+ "code": "CSE 491",
+ "slug": "cse-491",
+ "repo": "CSE-491-Senior-Design-Project-I",
+ "title": "Senior Design Project I",
+ "program": "cse",
+ "year": 4,
  "lead": "Bitirme projesinin her adımı: proposal, requirements, tasarım, rapor ve demo.",
- "start": {
-  "title": "İlk dersten başla",
-  "page": "?konu=process"
- },
  "parts": [
   {
    "title": "Dersin düzeni",
-   "note": "Grup, danışman, not dağılımı ve deadline'lar",
    "items": [
     {
+     "kind": "lesson",
      "slug": "process",
+     "file": "lessons/process.html",
      "title": "Dersin işleyişi: grup, danışman, not dağılımı, deadline'lar",
      "lecture": "Week 1",
      "min": 48,
@@ -20,7 +25,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "supervisor-meetings",
+     "file": "lessons/supervisor-meetings.html",
      "title": "Danışman toplantıları ve Supervisor Meeting Form",
      "lecture": "Weeks 2–13",
      "min": 54,
@@ -30,15 +37,16 @@
       "Form"
      ]
     }
-   ]
+   ],
+   "note": "Grup, danışman, not dağılımı ve deadline'lar"
   },
   {
    "title": "Proposal",
-   "note": "Problem, literature review, requirements ve proposal",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "problem-and-scope",
+     "file": "lessons/problem-and-scope.html",
      "title": "Problem, hedef kullanıcı, scope ve success criteria",
      "lecture": "Weeks 2–3",
      "min": 58,
@@ -46,7 +54,9 @@
      "tags": []
     },
     {
+     "kind": "lesson",
      "slug": "similar-systems",
+     "file": "lessons/similar-systems.html",
      "title": "Benzer sistemler ve literature review",
      "lecture": "Week 4",
      "min": 36,
@@ -54,7 +64,9 @@
      "tags": []
     },
     {
+     "kind": "lesson",
      "slug": "requirements",
+     "file": "lessons/requirements.html",
      "title": "Requirements analysis: FR, NFR, MoSCoW, traceability",
      "lecture": "Week 5",
      "min": 52,
@@ -62,7 +74,9 @@
      "tags": []
     },
     {
+     "kind": "lesson",
      "slug": "proposal",
+     "file": "lessons/proposal.html",
      "title": "Project proposal'ı yazmak",
      "lecture": "Week 5",
      "min": 61,
@@ -71,15 +85,17 @@
       "%20"
      ]
     }
-   ]
+   ],
+   "note": "Problem, literature review, requirements ve proposal",
+   "exam": "vize"
   },
   {
    "title": "Tasarım ve ara rapor",
-   "note": "System design, teknoloji seçimi, ara rapor ve sunum",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "design-and-technology",
+     "file": "lessons/design-and-technology.html",
      "title": "System design ve technology selection",
      "lecture": "Weeks 6–7",
      "min": 61,
@@ -87,7 +103,9 @@
      "tags": []
     },
     {
+     "kind": "lesson",
      "slug": "midterm-report",
+     "file": "lessons/midterm-report.html",
      "title": "Ara rapor ve sunum",
      "lecture": "Week 8",
      "min": 60,
@@ -96,30 +114,34 @@
       "%20"
      ]
     }
-   ]
+   ],
+   "note": "System design, teknoloji seçimi, ara rapor ve sunum",
+   "exam": "vize"
   },
   {
    "title": "Geliştirme ve test",
-   "note": "Repository, geliştirme ve test",
-   "exam": "final",
    "items": [
     {
+     "kind": "lesson",
      "slug": "build-and-test",
+     "file": "lessons/build-and-test.html",
      "title": "Repository, geliştirme ve test",
      "lecture": "Weeks 9–13",
      "min": 57,
      "desc": "Grup repository'si, branching ve pull request, running skeleton ve CI, why yazan commit'ler, integration ve success criteria'ya karşı test.",
      "tags": []
     }
-   ]
+   ],
+   "note": "Repository, geliştirme ve test",
+   "exam": "final"
   },
   {
    "title": "Final teslimi",
-   "note": "Final report, demo, defence ve prova",
-   "exam": "final",
    "items": [
     {
+     "kind": "lesson",
      "slug": "final-and-demo",
+     "file": "lessons/final-and-demo.html",
      "title": "Final report, demo ve defence",
      "lecture": "Weeks 14–15",
      "min": 59,
@@ -129,27 +151,37 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "final-review",
+     "file": "lessons/final-review.html",
      "title": "Final teslimi ve demo provası",
      "lecture": "Final",
      "min": 48,
      "desc": "Gereksinimi kanıtla, prototip demosunu prova et ve rapordaki iddiaları kontrol et."
     }
-   ]
+   ],
+   "note": "Final report, demo, defence ve prova",
+   "exam": "final"
   },
   {
    "title": "Belgeler",
-   "note": "Syllabus ve danışman toplantı formu",
    "items": [
     {
-     "title": "Syllabus 2026–2027",
-     "file": "resources/2026-2027-fall/CSE491_Senior_Design_Project_I_Syllabus_Fall_2026-2027.pdf"
+     "kind": "file",
+     "file": "resources/2026-2027-fall/CSE491_Senior_Design_Project_I_Syllabus_Fall_2026-2027.pdf",
+     "title": "Syllabus 2026–2027"
     },
     {
-     "title": "Supervisor Meeting Form",
-     "file": "resources/2026-2027-fall/CSE491_Supervisor_Meeting_Form.docx"
+     "kind": "file",
+     "file": "resources/2026-2027-fall/CSE491_Supervisor_Meeting_Form.docx",
+     "title": "Supervisor Meeting Form"
     }
-   ]
+   ],
+   "note": "Syllabus ve danışman toplantı formu"
   }
- ]
+ ],
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=process"
+ }
 }

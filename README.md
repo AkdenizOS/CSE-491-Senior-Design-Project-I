@@ -133,4 +133,4 @@ scope and timeline actually looked like.
 
 | Term | Instructor | Schedule | Midterm | Final | Advisor / team / project | Notes |
 |------|-----------|----------|---------|-------|--------------------------|-------|
-| Fall 2026-2027 | Course assistant: Res. Asst. Berk Ercin | TBD | Week 8: report and presentation | Week 15: report, presentation and demo | Dr. Taha Yiğit Alkan / GiraffeGraph | [Lab lessons](https://akdenizos.org/lab/cse-491/); project documents in [assignments/2026-2027-fall-efe-kurucay/giraffegraph/](assignments/2026-2027-fall-efe-kurucay/giraffegraph/) |
+| Fall 2026-2027 | Course assistant: Res. Asst. Berk Ercin | TBD | Week 8: report and presentation | Week 15: report, presentation and demo | Dr. Taha Yiğit Alkan / GiraffeGraph | [Lab lessons](https://akdenizos.org/lec/cse-491/); project documents in [assignments/2026-2027-fall-efe-kurucay/giraffegraph/](assignments/2026-2027-fall-efe-kurucay/giraffegraph/) |
